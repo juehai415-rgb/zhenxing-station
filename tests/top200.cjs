@@ -1,6 +1,7 @@
 const assert = require('assert')
-const { parseBattleTime, makeBattleKey, normalizeBattle, mergeBattles } = require('../scripts/collect_top200.cjs')
+const { extractToken, decodeArmyShareCode, parseBattleTime, makeBattleKey, normalizeBattle, mergeBattles } = require('../scripts/collect_top200.cjs')
 const { getLastLegendWindow, summarizeBattles } = require('../scripts/publish_lineups.cjs')
+const { mergeMeta } = require('../scripts/publish_meta.cjs')
 
 // 1. Supercell timestamp parsing
 const d = parseBattleTime('20261221T053015.000Z')
@@ -66,5 +67,41 @@ const noArmy = summarizeBattles([b1Dup], win, new Date('2026-12-21T06:00:00.000Z
 assert.strictEqual(noArmy.hasArmyDetails, false)
 assert.strictEqual(noArmy.items.length, 0)
 assert.strictEqual(noArmy.overallThreeStarRate, 100)
+
+// A token pasted with a trailing description is normalized without reading or logging a real secret.
+const testToken = 'eyJtest.header.signature'
+assert.equal(extractToken(testToken + '描述'), testToken)
+assert.throws(() => extractToken('missing-token'))
+assert.throws(() => extractToken(testToken + ' ' + testToken))
+const decoded = decodeArmyShareCode('h0p10e14_32i1x87d1x9u10x8-6x5s1x2')
+assert.deepStrictEqual(decoded, [{ id: 8, name: '飞龙', count: 10 }, { id: 5, name: '气球兵', count: 6 }])
+assert.deepStrictEqual(decodeArmyShareCode('u1x999999'), [])
+const apiBattle = normalizeBattle('#P1', { battleType: 'LEGEND', attack: true, opponentPlayerTag: '#P2', battleTimestamp: '20261220T120000.000Z', battleTime: 90, stars: 3, armyShareCode: 'u10x8-6x5' })
+assert.equal(makeBattleKey(apiBattle), makeBattleKey(b1))
+assert.deepStrictEqual(apiBattle.troops, decoded)
+
+const fs = require('node:fs')
+const path = require('node:path')
+const base = require('../config/meta.json')
+const meta = mergeMeta(base, summary)
+assert.deepStrictEqual(meta.armies, base.armies)
+assert.deepStrictEqual(meta.stats, base.stats)
+assert.equal(meta.top200.armySampleCount, 2)
+assert.throws(() => mergeMeta(base, noArmy))
+
+// Exercise the same service that reads data on the Top流派 page.
+global.wx = {
+  getStorageSync: () => '',
+  setStorageSync: () => {},
+  getFileSystemManager: () => ({ readFileSync: p => p.endsWith('config/meta.json') ? JSON.stringify(meta) : fs.readFileSync(path.resolve(__dirname, '..', p), 'utf8') }),
+}
+const station = require('../services/station.js')
+assert(station.isValidRemoteMeta(meta))
+const top = station.topStats()
+assert.equal(top.live, true)
+assert.equal(top.totalAttacks, 2)
+assert.equal(top.items.length, 2)
+assert.equal(top.groundAttacks + top.airAttacks + top.otherAttacks, 2)
+assert.equal(station.isValidRemoteMeta({ ...meta, top200: { ...summary, armySampleCount: 0 } }), false)
 
 console.log('PASS: top200 timestamp parse, attack/defense dedupe, 10d retention, Mon 05:00 UTC window, topBase=200 summary, honesty check')

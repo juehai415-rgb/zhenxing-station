@@ -151,11 +151,16 @@ function parseMeta(doc){
   stats[[s.army,Number(s.lv),s.range].join('|')]={usage:pct(s.usage),stars:pct(s.stars),samples:count(s.samples),
    source,statTime,verified:s.status===VERIFIED&&!!source&&!!statTime,loadout:parseLoadout(s.loadout)}
  })
- return {armies,stats,caps,squads,error:''}
+ const t=doc.top200
+ const top200=t&&t.topBase===200&&t.hasArmyDetails===true&&count(t.armySampleCount)>0&&Array.isArray(t.items)&&
+  t.items.length&&t.items.every(x=>x&&str(x.key)&&str(x.name)&&['陆军','空军'].includes(x.category)&&count(x.samples)>0&&pct(x.usage)!=null)&&
+  t.items.reduce((n,x)=>n+x.samples,0)<=t.armySampleCount&&str(t.source)&&str(t.window&&t.window.label)?t:null
+ return {armies,stats,caps,squads,top200,error:''}
 }
 function isValidRemoteMeta(doc){
  if(!doc||typeof doc!=='object'||Array.isArray(doc))return false
  const parsed=parseMeta(doc)
+ if(doc.top200!=null&&!parsed.top200)return false
  const statKeys=Object.keys(parsed.stats)
  if(parsed.armies.length<5||statKeys.length<5)return false
  // 防止异常/空数据覆盖线上好数据：确保至少有 5 条已核实统计记录且使用率在 0~100 之间
@@ -194,7 +199,7 @@ function refreshMeta(onDone,customUrl){
    const raw=res&&res.statusCode===200?res.data:null
    let doc=raw
    if(typeof raw==='string'){try{doc=JSON.parse(raw)}catch(e){doc=null}}
-   if(!isValidRemoteMeta(doc)){if(onDone)onDone(false,{reason:'invalid-data'});return}
+   if(!isValidRemoteMeta(doc)||(loadMeta().top200&&!parseMeta(doc).top200)){if(onDone)onDone(false,{reason:'invalid-data'});return}
    try{write(META_CACHE_KEY,JSON.stringify(doc))}catch(e){}
    metaCache=parseMeta(doc)
    rebuildArmies()
@@ -296,6 +301,20 @@ async function upload(paths){
 }
 function removeLocal(paths){paths.forEach(filePath=>wx.getFileSystemManager().unlink({filePath,fail(){}}))}
 function topStats(sort='usage'){
+ const live=loadMeta().top200
+ if(live){
+  const rows=live.items.slice().sort((a,b)=>(pct(b[sort])??-1)-(pct(a[sort])??-1)||a.rank-b.rank)
+  const totalAttacks=live.armySampleCount
+  const listedAttacks=rows.reduce((n,x)=>n+x.samples,0)
+  const groundAttacks=rows.filter(x=>x.category==='陆军').reduce((n,x)=>n+x.samples,0)
+  const airAttacks=rows.filter(x=>x.category==='空军').reduce((n,x)=>n+x.samples,0)
+  const percent=n=>(100*n/totalAttacks).toFixed(1)
+  const items=rows.map((x,i)=>({...x,rank:i+1,id:'',leadIcon:'',usageText:pct(x.usage).toFixed(1)+'%',
+   starsText:pct(x.stars)==null?PENDING:pct(x.stars).toFixed(1)+'%',shareBar:Math.min(100,Math.round(x.usage*3.4))}))
+  return {scope:'全球前 200 采集样本',source:live.source,period:live.window.label,live:true,totalAttacks,listedAttacks,
+   listedPct:percent(listedAttacks),groundPct:percent(groundAttacks),airPct:percent(airAttacks),otherPct:percent(totalAttacks-listedAttacks),
+   groundAttacks,airAttacks,otherAttacks:totalAttacks-listedAttacks,count:items.length,items}
+ }
  const rows=ranking(19,2,sort).filter(x=>x.usageValue!=null)
  const totalAttacks=55250
  const listedAttacks=rows.reduce((s,x)=>s+(x.samples||0),0)
@@ -307,7 +326,7 @@ function topStats(sort='usage'){
  const airPct=Math.round(airAttacks/totalAttacks*1000)/10
  const items=rows.map(x=>({...x,estPlayers:Math.round(x.usage*10),
   shareBar:Math.min(100,Math.round(x.usage*3.4))}))
- return {totalAttacks,listedAttacks,listedPct:listedPct.toFixed(1),otherPct:otherPct.toFixed(1),
+ return {scope:'全球前 1000',source:'Goofy Goblins (goofygoblins.gg/meta)',period:'2026-12-13 至 2026-12-19',live:false,totalAttacks,listedAttacks,listedPct:listedPct.toFixed(1),otherPct:otherPct.toFixed(1),
   otherEstPlayers:Math.round(otherPct*10),
   groundAttacks,groundPct:groundPct.toFixed(1),groundEstPlayers:Math.round(groundPct*10),
   airAttacks,airPct:airPct.toFixed(1),airEstPlayers:Math.round(airPct*10),

@@ -1,5 +1,5 @@
 /**
- * 每周一北京时间 14:00（UTC 06:00，传奇联赛 13:00 结算后）汇总生成 data/lineups.json。
+ * 每周一北京时间 14:20（UTC 06:20，等待 14:00 的采集）汇总生成 data/lineups.json。
  *
  * 用法：
  *   node scripts/publish_lineups.cjs
@@ -17,6 +17,7 @@ const AIR_KEYWORDS = [
   'Electro Dragon', 'Dragon Rider', 'Minion', 'Baby Dragon', 'Rocket Balloon',
   'Super Dragon', 'Super Minion',
 ]
+const AIR_UNIT_IDS = new Set([5, 7, 8, 10, 17, 23, 57, 59, 63, 65, 76, 81, 84, 104, 120, 130, 198, 199, 203, 205, 206])
 
 function parseArgs(argv) {
   const opts = { inFile: DEFAULT_IN, outFile: DEFAULT_OUT }
@@ -63,7 +64,7 @@ function classifyArmy(troops) {
   for (const t of troops) {
     const w = Number(t.count) || 1
     totalWeight += w
-    if (AIR_KEYWORDS.some(k => String(t.name).includes(k))) airWeight += w
+    if (AIR_UNIT_IDS.has(t.id) || AIR_KEYWORDS.some(k => String(t.name).includes(k))) airWeight += w
   }
   if (!totalWeight) return '其他'
   return airWeight / totalWeight >= 0.45 ? '空军' : '陆军'
@@ -76,9 +77,10 @@ function buildLineupSignature(b) {
     .slice(0, 3)
   if (!core.length) return null
   return {
-    key: core.map(x => x.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')).join('+'),
+    key: core.map(x => encodeURIComponent(x.name.toLowerCase().trim())).sort().join('+'),
     name: core.map(x => x.name).join(' + '),
     category: classifyArmy(b.troops),
+    units: core.map(x => ({ name: x.name, qty: x.count })),
   }
 }
 
@@ -101,15 +103,20 @@ function summarizeBattles(battles, window, nowDate = new Date()) {
         key: sig.key,
         name: sig.name,
         category: sig.category,
+        units: sig.units,
         samples: 0,
         threeStars: 0,
+        starCount: 0,
         destSum: 0,
         destCount: 0,
       })
     }
     const g = buckets.get(sig.key)
     g.samples++
-    if (b.stars === 3) g.threeStars++
+    if (Number.isInteger(b.stars) && b.stars >= 0 && b.stars <= 3) {
+      g.starCount++
+      if (b.stars === 3) g.threeStars++
+    }
     if (Number.isFinite(b.destructionPercentage)) {
       g.destSum += b.destructionPercentage
       g.destCount++
@@ -122,13 +129,14 @@ function summarizeBattles(battles, window, nowDate = new Date()) {
     .slice(0, 15)
     .map((g, i) => {
       const usage = denom ? Math.round((g.samples / denom) * 1000) / 10 : 0
-      const stars = g.samples ? Math.round((g.threeStars / g.samples) * 1000) / 10 : 0
+      const stars = g.starCount ? Math.round((g.threeStars / g.starCount) * 1000) / 10 : null
       const avgDestruction = g.destCount ? Math.round((g.destSum / g.destCount) * 10) / 10 : null
       return {
         rank: i + 1,
         key: g.key,
         name: g.name,
         category: g.category,
+        units: g.units,
         samples: g.samples,
         usage,
         stars,
@@ -191,7 +199,9 @@ function main() {
   const raw = JSON.parse(fs.readFileSync(opts.inFile, 'utf8').replace(/^\uFEFF/, ''))
   const nowDate = opts.now ? new Date(opts.now) : new Date()
   const window = getLastLegendWindow(nowDate)
-  const doc = summarizeBattles(raw.battles || [], window, nowDate)
+  const { normalizeBattle } = require('./collect_top200.cjs')
+  const battles = (Array.isArray(raw) ? raw : raw.battles || []).map(b => normalizeBattle(null, b)).filter(Boolean)
+  const doc = summarizeBattles(battles, window, nowDate)
 
   fs.mkdirSync(path.dirname(opts.outFile), { recursive: true })
   fs.writeFileSync(opts.outFile, JSON.stringify(doc, null, 2), 'utf8')

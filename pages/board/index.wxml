@@ -1,6 +1,6 @@
 <view class="screen">
 <view class="fix"><view class="between"><view class="tabs"><button wx:for="{{['流派榜','配兵库','Top流派']}}" wx:key="*this" class="tab {{mode===index?'sel':''}}" data-i="{{index}}" data-key="mode" bindtap="change">{{item}}</button></view>
-<view class="flex gap"><button wx:if="{{mode===1}}" class="hit" aria-label="搜索配兵" bindtap="toggleSearch"><image class="ic" src="/assets/search{{search?'-a':''}}.png"/></button><text class="label hot nowrap">{{mode===2?'前1000':mode===1?'全球':'已核实'}}</text></view></view>
+<view class="flex gap"><button wx:if="{{mode===1}}" class="hit" aria-label="搜索配兵" bindtap="toggleSearch"><image class="ic" src="/assets/search{{search?'-a':''}}.png"/></button><text class="label hot nowrap">{{mode===2?(top.live?'前200':'前1000'):mode===1?'全球':'已核实'}}</text></view></view>
 <view class="flex gap section" wx:if="{{mode===1&&search}}"><input class="form grow" value="{{query}}" placeholder="搜流派名称或兵种标签" bindinput="input" maxlength="36" focus="{{true}}"/><button class="gold" bindtap="toggleSearch">取消</button></view>
 <block wx:if="{{mode===0}}"><view class="between section"><text class="label hot nowrap">传奇1 · 646,337 场排位进攻</text><view class="flex sorts"><button wx:for="{{['使用率','三星率']}}" wx:key="*this" data-key="sort" data-i="{{index}}" bindtap="change" class="{{sort===index?'gold':'muted'}}">{{item}}{{sort===index?' ↓':''}}</button></view></view>
 <view class="note">{{info.note}} · 2026-12-13 至 2026-12-19</view>
@@ -9,7 +9,7 @@
 <view class="grow"><zx-filters items="{{cats}}" value="{{cat}}" bind:choose="filterCat"/></view></view>
 <view class="between note"><text>{{armies.length}} 组配兵 · 含完整药水</text><button class="flex" bindtap="sortArmy"><image class="sm" src="/assets/sort.png"/>{{orders[order]}}</button></view>
 </block>
-<block wx:if="{{mode===2}}"><view class="between section"><text class="label hot nowrap">全球前 1000 · 55,250 场</text><view class="flex sorts"><button wx:for="{{['使用率','三星率']}}" wx:key="*this" data-key="sort" data-i="{{index}}" bindtap="change" class="{{sort===index?'gold':'muted'}}">{{item}}{{sort===index?' ↓':''}}</button></view></view>
+<block wx:if="{{mode===2}}"><view class="between section"><text class="label hot nowrap">{{top.scope}} · {{top.totalAttacks}} 场</text><view class="flex sorts"><button wx:for="{{['使用率','三星率']}}" wx:key="*this" data-key="sort" data-i="{{index}}" bindtap="change" class="{{sort===index?'gold':'muted'}}">{{item}}{{sort===index?' ↓':''}}</button></view></view>
 </block></view>
 <block wx:if="{{mode===0}}">
 <view class="rows">
@@ -35,7 +35,7 @@
 <block wx:if="{{mode===2}}">
 <view wx:if="{{top}}" class="top-hero section">
 <view class="th-head between">
-<view class="col"><text class="th-eyebrow">全球前 1000 · 分布概览</text><text class="th-title">陆军 vs 空军</text></view>
+<view class="col"><text class="th-eyebrow">{{top.scope}} · 分布概览</text><text class="th-title">陆军 vs 空军</text></view>
 <text class="th-pill">前 {{top.count}} 组 · {{top.listedPct}}%</text>
 </view>
 <view class="split-bar">
@@ -47,22 +47,22 @@
 <view class="tl-item">
 <view class="tl-label"><view class="tl-dot land"></view><text>陆军</text></view>
 <view class="tl-val"><text class="tl-num gold">{{top.groundPct}}</text><text class="tl-unit gold">%</text></view>
-<text class="tl-sub">约 {{top.groundEstPlayers}} 人</text>
+<text class="tl-sub">{{top.live?top.groundAttacks+' 场':'约 '+top.groundEstPlayers+' 人'}}</text>
 </view>
 <view class="tl-div"></view>
 <view class="tl-item">
 <view class="tl-label"><view class="tl-dot air"></view><text>空军</text></view>
 <view class="tl-val"><text class="tl-num teal">{{top.airPct}}</text><text class="tl-unit teal">%</text></view>
-<text class="tl-sub">约 {{top.airEstPlayers}} 人</text>
+<text class="tl-sub">{{top.live?top.airAttacks+' 场':'约 '+top.airEstPlayers+' 人'}}</text>
 </view>
 <view class="tl-div"></view>
 <view class="tl-item">
 <view class="tl-label"><view class="tl-dot other"></view><text>其他</text></view>
 <view class="tl-val"><text class="tl-num slate">{{top.otherPct}}</text><text class="tl-unit slate">%</text></view>
-<text class="tl-sub">约 {{top.otherEstPlayers}} 人</text>
+<text class="tl-sub">{{top.live?top.otherAttacks+' 场':'约 '+top.otherEstPlayers+' 人'}}</text>
 </view>
 </view>
-<view class="th-foot">55,250 场排位（12/13–12/19）· 人数按前 1000 折算</view>
+<view class="th-foot">{{top.totalAttacks}} 场 · {{top.period}}{{top.live?' · 含配兵明细的采集记录':' · 人数按前 1000 折算'}}</view>
 </view>
 <view class="rows section">
 <view wx:for="{{top.items}}" wx:key="key" class="panel top-row" bindtap="open" data-id="{{item.id}}" hover-class="pressed">
@@ -72,11 +72,11 @@
 <image wx:if="{{item.leadIcon}}" src="{{item.leadIcon}}" class="top-ic"/>
 <view class="col grow rowleft"><view class="h3 rtitle">{{item.name}}</view><view class="flex gap"><text class="label nowrap">{{item.category}}</text><text class="small muted nowrap">{{item.samples}} 场</text></view></view>
 </view>
-<view class="top-right col"><text class="gold top-pct">{{item.usageText}}</text><text class="small teal nowrap">约 {{item.estPlayers}} 人</text></view>
+<view class="top-right col"><text class="gold top-pct">{{item.usageText}}</text><text class="small teal nowrap" wx:if="{{!top.live}}">约 {{item.estPlayers}} 人</text></view>
 </view>
 <view class="track section"><view class="bar {{item.category==='空军'?'sea':''}}" style="width:{{item.shareBar}}%"></view></view>
-<view class="between small top-foot"><text class="muted">三星率 <text class="teal">{{item.starsText}}</text></text><text class="muted">查看配兵 ›</text></view>
+<view class="between small top-foot"><text class="muted">三星率 <text class="teal">{{item.starsText}}</text></text><text class="muted" wx:if="{{item.id}}">查看配兵 ›</text></view>
 </view>
 </view>
-<view class="end">数据来源：Goofy Goblins (goofygoblins.gg/meta) · 全球前 1000 实测统计</view>
+<view class="end">数据来源：{{top.source}} · {{top.scope}}</view>
 </block></view>

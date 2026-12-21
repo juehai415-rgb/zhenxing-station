@@ -9,7 +9,7 @@ const path = require('path')
 
 const target = process.argv[2]
   ? path.resolve(process.argv[2])
-  : path.resolve(__dirname, '../miniprogram/config/meta.json')
+  : path.resolve(__dirname, '../config/meta.json')
 
 if (!fs.existsSync(target)) {
   console.error('文件不存在:', target)
