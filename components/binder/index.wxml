@@ -1,0 +1,9 @@
+<view class="sheet-bg" wx:if="{{visible}}" bindtap="dismiss">
+<view class="sheet" catchtap="stop">
+<view class="between"><text class="h2">{{bind.valid?'创作者代码绑定':bind.at?'已过期，请重新绑定':'先绑定创作者代码'}}</text><button class="hit" bindtap="dismiss" aria-label="关闭"><image class="ic" src="/assets/close.png"/></button></view>
+<view class="note">阵型与配兵共用 7 天有效期，确认后再点复制。</view>
+<view class="tile between section"><text class="h3">{{code}}</text><button class="gold" bindtap="copyCode">复制代码</button></view>
+<view class="section flex gap" wx:for="{{['复制上方创作者代码','在游戏内的创作者支持入口粘贴并确认','返回小站，点击下方按钮记录绑定']}}" wx:key="*this"><view class="step center">{{index+1}}</view><view class="grow">{{item}}</view></view>
+<view class="note section">演示模式 · 暂无步骤截图，代码为占位符。仅本地计时，无法验证游戏内实际绑定。</view>
+<button class="primary section" bindtap="confirm">{{bind.action}}</button>
+</view></view>

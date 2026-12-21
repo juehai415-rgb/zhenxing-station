@@ -1,0 +1,48 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/library/index",
+    "pages/board/index",
+    "pages/tools/index",
+    "pages/me/index",
+    "pages/detail/index",
+    "pages/post/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "阵型小站",
+    "navigationBarBackgroundColor": "#101115",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#101115",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#b8becb",
+    "selectedColor": "#ffbf51",
+    "backgroundColor": "#181a20",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/library/index",
+        "text": "阵容"
+      },
+      {
+        "pagePath": "pages/board/index",
+        "text": "配兵"
+      },
+      {
+        "pagePath": "pages/tools/index",
+        "text": "工具"
+      },
+      {
+        "pagePath": "pages/me/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

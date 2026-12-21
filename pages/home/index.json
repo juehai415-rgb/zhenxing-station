@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "阵型小站",
+  "usingComponents": {
+    "zx-card": "/components/card/index",
+    "zx-binder": "/components/binder/index"
+  }
+}

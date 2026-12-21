@@ -1,0 +1,95 @@
+<view class="screen">
+<block wx:if="{{entry}}">
+ <view class="scene welcome">
+  <image class="map" mode="aspectFill" src="/assets/tools-banner.webp"/>
+  <view class="shade"></view>
+  <view class="over"><view class="teal small">部落冲突 · 村庄档案</view>
+  <view class="h1">导入玩家数据</view>
+  <view class="subtitle">查看等级进度和升级倒计时</view></view>
+ </view>
+ <view class="panel section">
+  <view class="between"><text class="h2">村庄 JSON</text><text class="small">仅保存在本机</text></view>
+  <textarea class="form paste section" value="{{raw}}" bindinput="input" maxlength="262144" placeholder="粘贴游戏导出的完整 JSON，或选择文件" placeholder-style="color:#9fa7b6"/>
+  <view wx:if="{{error}}" class="warn section note">{{error}}</view>
+  <view class="btnrow"><button class="secondary" bindtap="file">选择文件</button><button class="primary" bindtap="submit">预览数据</button></view>
+  <button class="wide gold section" wx:if="{{saved}}" bindtap="cancel">返回已保存的村庄</button>
+ </view>
+ <button class="between gap section wide preview" bindtap="demo">
+  <image class="icon coc-ic" src="/assets/coc/home_th19.webp"/>
+  <view class="grow"><view class="h3">先看示例村庄</view><view class="small">19 本家乡 · 10 本夜世界</view></view><text class="gold">体验 ›</text>
+ </button>
+ <view class="help">
+  <view class="h3">怎么获取数据？</view>
+  <view class="note section">在支持导出的游戏版本中，依次打开「设置 → 更多设置 → 数据导出」，复制村庄数据后回到这里粘贴。</view>
+  <view class="small section">无需登录或提供验证码。只使用自己的村庄文件，单个文件不超过 256 KB。</view>
+
+ </view>
+</block>
+<block wx:else>
+ <view class="between gap">
+  <view class="grow">
+   <view class="h2 break">{{meta.name}}</view>
+   <view class="small break">{{meta.name!==meta.tag?(meta.tag?meta.tag+' · ':''):''}}{{pending?'导入预览':(tryout?'示例数据':(meta.demo?'本机示例':'本机记录'))}}</view>
+  </view>
+  <button wx:if="{{!pending}}" class="secondary compact" bindtap="send">导出 JSON</button>
+  <button wx:if="{{!pending}}" class="gold" bindtap="enter">{{meta.demo?'导入村庄':'更新数据'}}</button>
+  <button wx:if="{{pending}}" class="note" bindtap="cancel">取消</button>
+ </view>
+ <view wx:if="{{pending}}" class="panel section confirm">
+  <view class="note">{{notice||'核对玩家和导出时间后，保存到本机。'}}</view>
+  <view class="small">{{meta.noTime?'导入':'导出'}}时间 {{meta.when}}</view>
+  <button class="wide primary section" bindtap="commit">{{saved?'确认替换':'确认导入'}}</button>
+ </view>
+ <view class="togs section" wx:if="{{options.length>1}}">
+  <button wx:for="{{options}}" wx:key="*this" class="tog {{i===index?'sel':''}}" data-i="{{index}}" bindtap="switchView">{{item}}</button>
+ </view>
+ <view class="scene section prog-scene">
+  <image class="prog-hero" mode="aspectFill" src="/assets/progress-hero.webp"/>
+  <view class="prog-shade"></view>
+  <view class="over prog-over">
+   <view class="subtitle prog-sub">{{options.length===1?options[0]+' · ':''}}等级进度</view>
+   <view class="figure prog-fig">{{known?total+'%':'暂无上限'}}</view>
+   <view class="subtitle prog-sub">{{quantity}} 个项目 · {{run.length}} 项升级中</view>
+   <view class="track prog-track"><view class="bar prog-bar" style="width:{{total}}%"></view></view>
+  </view>
+ </view>
+ <view class="small stamp">{{meta.noTime?'缺少导出时间，按首次导入估算':'数据时间'}} · {{meta.when}}</view>
+ <view class="between block-title"><view class="h2">正在升级<text class="gold jobnum">{{run.length}}</text></view><text class="small">按预计完工时间</text></view>
+ <view class="panel queue">
+  <view class="job flex gap" wx:for="{{run}}" wx:key="key">
+   <image class="icon coc-ic" src="{{item.iconSrc||('/assets/unit'+item.icon+'.png')}}"/>
+   <view class="grow"><view class="h3 break">{{item.name}}{{item.quantity>1?' ×'+item.quantity:''}}</view><view class="small">{{item.action}}</view></view>
+   <view class="right"><view class="remaining gold">{{item.left}}</view><view class="small">{{item.at}} 完工</view></view>
+  </view>
+  <view class="note quiet" wx:if="{{!run.length}}">{{done.length?'本次导入的倒计时均已到期':'这份数据中没有升级计时'}}</view>
+  <button class="wide between note" wx:if="{{done.length}}" bindtap="finished"><text>预计已完成 · {{done.length}}</text><text class="teal">{{expanded?'收起':'查看'}}</text></button>
+  <block wx:if="{{expanded}}">
+   <view class="between job gap" wx:for="{{done}}" wx:key="key"><view class="grow break">{{item.name}}<view class="small">{{item.action}}</view></view><text class="teal small">{{item.at}}</text></view>
+  </block>
+ </view>
+ <view class="small stamp">计时按导出时的剩余秒数推算。使用加速或升级完成后，请重新导入以更新等级。</view>
+ <view class="between heading"><view class="h2">分类进度</view><button class="note {{only?'gold':''}}" bindtap="filter">{{only?'显示全部':'隐藏满级'}}</button></view>
+ <view wx:if="{{unknown||meta.skipped}}" class="note caution">未计入进度 · {{unknown?'上限待核对 '+unknown+' 个 ':''}}{{meta.skipped?'缺少等级 '+meta.skipped+' 条（全村）':''}}</view>
+ <view class="panel queue">
+  <view class="quiet note" wx:if="{{!groups.length}}">所有已识别的项目均已满级</view>
+  <view class="category" wx:for="{{groups}}" wx:key="title" wx:for-item="g" wx:for-index="gi">
+   <view class="flex gap grouphead" bindtap="expand" data-i="{{gi}}" hover-class="pressed">
+    <image class="icon coc-ic" src="{{g.iconSrc||('/assets/unit'+g.icon+'.png')}}"/>
+    <view class="grow"><view class="between gap"><view class="break">{{g.title}}<text class="small jobnum">×{{g.quantity}}</text></view><text class="pct {{g.pct===100?'teal':''}}">{{g.known?g.pct+'%':'待核对'}}</text></view>
+    <view class="track"><view class="bar {{g.pct===100?'sea':''}}" style="width:{{g.pct}}%"></view></view></view>
+    <image class="sm" src="/assets/{{opened===gi?'up':'down'}}.png"/>
+   </view>
+   <view wx:if="{{opened===gi}}" class="tile details">
+    <view wx:for="{{detail}}" wx:key="key" class="between gap job">
+     <view class="grow break"><view>{{item.name}} ×{{item.qty}}</view><view class="small gold" wx:if="{{item.finish}}">预计 {{item.ending}}</view><view class="small" wx:if="{{item.special}}">{{item.special}}</view></view>
+     <view class="right"><view class="{{item.cap===item.cur&&item.cap?'teal':'light'}}">{{item.cur}} / {{item.cap||'—'}} 级</view><view class="small">{{item.cap?item.pct+'%':'上限待核对'}}</view></view>
+    </view>
+   </view>
+  </view>
+ </view>
+ <view class="small section">仅统计文件内有等级上限的项目。按数量累加当前等级，再除以对应上限总和。上限参考社区等级表，超充等级单列。</view>
+ <view class="btnrow" wx:if="{{!pending}}"><button class="secondary" bindtap="send">导出 JSON</button><button class="primary" bindtap="enter">{{meta.demo?'导入我的村庄':'重新导入'}}</button></view>
+ <button wx:if="{{saved&&!pending&&!tryout}}" class="wide note section" bindtap="erase">移除本机村庄记录</button>
+ <button wx:if="{{saved&&!pending&&tryout}}" class="wide note section" bindtap="cancel">返回本机记录</button>
+</block>
+</view>

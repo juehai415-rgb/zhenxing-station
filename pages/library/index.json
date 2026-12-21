@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "阵容",
+  "usingComponents": {
+    "zx-card": "/components/card/index",
+    "zx-filters": "/components/filters/index"
+  }
+}

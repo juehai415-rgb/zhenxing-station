@@ -1,0 +1,46 @@
+<view class="single ios-post">
+<view class="togs ios-togs"><button wx:for="{{['方案投稿','意见反馈']}}" wx:key="*this" data-i="{{index}}" class="tog ios-tog {{(feedback?1:0)===index?'sel':''}}" bindtap="mode">{{item}}</button></view>
+<view class="ios-tip">本地模拟 · 内容与图片仅保存于当前设备</view>
+<block wx:if="{{!feedback}}">
+<view class="ios-sec between"><text class="ios-sec-title">方案截图</text><text class="ios-badge">{{images.length}} / 3</text></view>
+<view class="ios-pics">
+<view wx:for="{{images}}" wx:key="*this" class="picture ios-pic">
+<image src="{{item}}" mode="aspectFill" bindtap="zoom" data-src="{{item}}" class="snap"/><button class="remove ios-rm" data-i="{{index}}" bindtap="remove" aria-label="移除图片">×</button></view>
+<button wx:if="{{images.length<3}}" class="picture col upload ios-upload" bindtap="add"><image class="ic ios-plus" src="/assets/plus.png"/><text class="ios-utxt">添加图片</text></button>
+</view>
+<view class="ios-sec"><text class="ios-sec-title">基本信息</text></view>
+<view class="ios-group">
+<input class="ios-input" bindinput="input" data-k="title" value="{{title}}" placeholder="方案标题（最多 36 字）" placeholder-style="color:rgba(235,235,245,.34)" maxlength="36"/>
+</view>
+<view class="ios-sec"><text class="ios-sec-title">方案参数</text></view>
+<view class="ios-group ios-rows">
+<picker range="{{['阵型','配兵']}}" value="{{type}}" data-k="type" bindchange="pick"><view class="between ios-row"><text class="ios-lbl">类型</text><view class="flex ios-val-wrap"><text class="ios-val">{{type?'配兵':'阵型'}}</text><text class="ios-chev">›</text></view></view></picker>
+<view class="ios-sep"></view>
+<picker range="{{levels}}" value="{{lev}}" data-k="lev" bindchange="pick"><view class="between ios-row"><text class="ios-lbl">大本等级</text><view class="flex ios-val-wrap"><text class="ios-val">{{levels[lev]}} 本</text><text class="ios-chev">›</text></view></view></picker>
+<view class="ios-sep"></view>
+<picker range="{{categories}}" value="{{cat}}" data-k="cat" bindchange="pick"><view class="between ios-row"><text class="ios-lbl">用途</text><view class="flex ios-val-wrap"><text class="ios-val">{{categories[cat]}}</text><text class="ios-chev">›</text></view></view></picker>
+<view class="ios-sep"></view>
+<picker range="{{servers}}" value="{{server}}" data-k="server" bindchange="pick"><view class="between ios-row"><text class="ios-lbl">服务器</text><view class="flex ios-val-wrap"><text class="ios-val">{{servers[server]}}</text><text class="ios-chev">›</text></view></view></picker>
+</view>
+<view class="ios-sec"><text class="ios-sec-title">链接与说明</text></view>
+<view class="ios-group">
+<input class="ios-input" placeholder="方案链接，演示可填 MOCK_TEST" placeholder-style="color:rgba(235,235,245,.34)" maxlength="2048" bindinput="input" data-k="link" value="{{link}}"/>
+<view class="ios-sep"></view>
+<textarea class="ios-area" placeholder="说明用途或使用技巧" placeholder-style="color:rgba(235,235,245,.34)" maxlength="500" bindinput="input" data-k="text" value="{{text}}"/>
+</view>
+<view class="ios-foot">单图最大 3 MB · 链接失效或图片不清会被驳回</view>
+</block>
+<block wx:if="{{feedback}}">
+<view class="ios-sec"><text class="ios-sec-title">反馈信息</text></view>
+<view class="ios-group ios-rows">
+<picker range="{{kinds}}" value="{{kind}}" data-k="kind" bindchange="pick"><view class="between ios-row"><text class="ios-lbl">反馈类型</text><view class="flex ios-val-wrap"><text class="ios-val">{{kinds[kind]}}</text><text class="ios-chev">›</text></view></view></picker>
+</view>
+<view class="ios-sec"><text class="ios-sec-title">详细描述</text></view>
+<view class="ios-group">
+<textarea class="ios-area" placeholder="写下你的建议或遇到的问题" placeholder-style="color:rgba(235,235,245,.34)" maxlength="500" bindinput="input" data-k="message" value="{{message}}"/>
+<view class="ios-sep"></view>
+<input class="ios-input" placeholder="联系方式（选填）" placeholder-style="color:rgba(235,235,245,.34)" maxlength="60" bindinput="input" data-k="contact" value="{{contact}}"/>
+</view>
+</block>
+<button class="primary ios-submit" bindtap="submit" disabled="{{busy}}" loading="{{busy}}">{{feedback?'提交反馈':'提交审核'}}</button>
+</view>

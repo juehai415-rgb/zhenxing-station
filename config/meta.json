@@ -1,0 +1,3105 @@
+{
+  "schema": 3,
+  "_说明": [
+    "流派榜与兵阵-配兵库数据文件，由 services/station.js 读取。",
+    "caps 记录 15–19 本最高兵营人口、城堡援兵人口、法术格与攻城机器数量。",
+    "stats 按 lv × range 存储使用率、三星率、样本量：range=top1000 时按大本 lv (15–19) 供配兵库使用；range=legend1 时 lv=0 供传奇1 流派榜使用。",
+    "armies 是流派定义；stats 按 lv × range 存储使用率、三星率、样本量，全部 55 条记录均已附带完整配兵 loadout（部队、攻城机器、法术、援兵及援兵法术；前 3 名另附英雄/战宠/装备）。",
+    "数据来源：Goofy Goblins (goofygoblins.gg/meta)，统计周期 2026-12-13 至 2026-12-19。"
+  ],
+  "defaultSource": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+  "defaultStatTime": "2026-12-13 至 2026-12-19",
+  "caps": {
+    "19": {
+      "camp": 352,
+      "campLevel": 14,
+      "campEach": 88,
+      "cc": 60,
+      "ccLevel": 15,
+      "ccSpells": 4,
+      "spellsFactory": 11,
+      "siegeSlots": 2
+    },
+    "18": {
+      "camp": 352,
+      "campLevel": 14,
+      "campEach": 88,
+      "cc": 55,
+      "ccLevel": 14,
+      "ccSpells": 4,
+      "spellsFactory": 11,
+      "siegeSlots": 2
+    },
+    "17": {
+      "camp": 340,
+      "campLevel": 13,
+      "campEach": 85,
+      "cc": 55,
+      "ccLevel": 13,
+      "ccSpells": 3,
+      "spellsFactory": 11,
+      "siegeSlots": 2
+    },
+    "16": {
+      "camp": 320,
+      "campLevel": 12,
+      "campEach": 80,
+      "cc": 50,
+      "ccLevel": 12,
+      "ccSpells": 3,
+      "spellsFactory": 11,
+      "siegeSlots": 2
+    },
+    "15": {
+      "camp": 320,
+      "campLevel": 12,
+      "campEach": 80,
+      "cc": 50,
+      "ccLevel": 11,
+      "ccSpells": 3,
+      "spellsFactory": 11,
+      "siegeSlots": 1
+    }
+  },
+  "squads": [
+    {
+      "name": "皮卡泰坦小队",
+      "nameEn": "P.E.K.K.A Titan Squad",
+      "members": "1×皮卡超人 + 1×雷电泰坦",
+      "space": 46,
+      "unlockTh": 17
+    },
+    {
+      "name": "天使小队",
+      "nameEn": "Healer Squad",
+      "members": "5×天使 + 1×气球兵",
+      "space": 70,
+      "unlockTh": 16
+    },
+    {
+      "name": "石头女巫小队",
+      "nameEn": "Golem Witch Squad",
+      "members": "1×戈仑石人 + 4×女巫",
+      "space": 55,
+      "unlockTh": 13
+    },
+    {
+      "name": "气球小队",
+      "nameEn": "Balloon Squad",
+      "members": "4×气球兵",
+      "space": 16,
+      "unlockTh": 12
+    },
+    {
+      "name": "飞龙小队",
+      "nameEn": "Dragons Squad",
+      "members": "飞龙编队",
+      "space": null,
+      "unlockTh": null
+    },
+    {
+      "name": "弓蛮小队",
+      "nameEn": "Barch Squad",
+      "members": "野蛮人 + 弓箭手编队",
+      "space": null,
+      "unlockTh": null
+    },
+    {
+      "name": "野猪骑士小队",
+      "nameEn": "Hog Rider Squad",
+      "members": "野猪骑士编队",
+      "space": null,
+      "unlockTh": null
+    },
+    {
+      "name": "炸弹人小队",
+      "nameEn": "Wall Breaker Squad",
+      "members": "炸弹人编队",
+      "space": null,
+      "unlockTh": null
+    }
+  ],
+  "armies": [
+    {
+      "key": "titan-healer-golemwitch",
+      "name": "皮卡泰坦 + 天使 + 石头女巫",
+      "nameEn": "P.E.K.K.A Titan Squad + Healer Squad + Golem Witch Squad",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "皮卡泰坦小队",
+          "qty": 4,
+          "icon": 1
+        },
+        {
+          "name": "天使小队",
+          "qty": 1,
+          "icon": 3
+        },
+        {
+          "name": "石头女巫小队",
+          "qty": 1,
+          "icon": 4
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "balloon-inferno-hound",
+      "name": "气球 + 地狱飞龙 + 冰狗",
+      "nameEn": "Balloon Squad + Inferno Dragon + Ice Hound",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "气球小队",
+          "qty": 16,
+          "icon": 2
+        },
+        {
+          "name": "地狱飞龙",
+          "qty": 3,
+          "icon": 5
+        },
+        {
+          "name": "冰狗",
+          "qty": 1,
+          "icon": 6
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "titan-healer",
+      "name": "皮卡泰坦 + 天使小队",
+      "nameEn": "P.E.K.K.A Titan Squad + Healer Squad",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "皮卡泰坦小队",
+          "qty": 5,
+          "icon": 1
+        },
+        {
+          "name": "天使小队",
+          "qty": 1,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "titan-healer-barch",
+      "name": "皮卡泰坦 + 天使 + 弓蛮小队",
+      "nameEn": "P.E.K.K.A Titan Squad + Healer Squad + Barch Squad",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "皮卡泰坦小队",
+          "qty": 3,
+          "icon": 1
+        },
+        {
+          "name": "天使小队",
+          "qty": 1,
+          "icon": 3
+        },
+        {
+          "name": "弓蛮小队",
+          "qty": 3,
+          "icon": 0
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "titan-healer-ruinwitch",
+      "name": "皮卡泰坦 + 天使 + 废墟女巫",
+      "nameEn": "P.E.K.K.A Titan Squad + Healer Squad + Ruin Witch",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "皮卡泰坦小队",
+          "qty": 4,
+          "icon": 1
+        },
+        {
+          "name": "天使小队",
+          "qty": 1,
+          "icon": 3
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 2,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "rocketloon-healer-druid",
+      "name": "火箭气球 + 天使 + 德鲁伊",
+      "nameEn": "Rocket Balloon + Healer",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "火箭气球",
+          "qty": 9,
+          "icon": 2
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "德鲁伊",
+          "qty": 3,
+          "icon": 9
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "balloon-hound-inferno",
+      "name": "气球 + 双冰狗 + 地狱飞龙",
+      "nameEn": "Balloon Squad + Ice Hound + Inferno Dragon",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "气球小队",
+          "qty": 12,
+          "icon": 2
+        },
+        {
+          "name": "冰狗",
+          "qty": 2,
+          "icon": 6
+        },
+        {
+          "name": "地狱飞龙",
+          "qty": 3,
+          "icon": 5
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "thrower-healer-ruinwitch",
+      "name": "投掷手 + 天使 + 废墟女巫",
+      "nameEn": "Thrower + Healer + Ruin Witch",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "投掷手",
+          "qty": 8,
+          "icon": 8
+        },
+        {
+          "name": "天使",
+          "qty": 8,
+          "icon": 3
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 3,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "titan-ruinwitch",
+      "name": "皮卡泰坦 + 废墟女巫",
+      "nameEn": "P.E.K.K.A Titan Squad + Ruin Witch",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "皮卡泰坦小队",
+          "qty": 6,
+          "icon": 1
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 2,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "superyeti-ruinwitch",
+      "name": "超级雪怪 + 废墟女巫",
+      "nameEn": "Super Yeti + Ruin Witch",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "超级雪怪",
+          "qty": 7,
+          "icon": 6
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 2,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "dragons-balloon",
+      "name": "飞龙小队 + 气球小队",
+      "nameEn": "Dragons Squad + Balloon Squad",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "飞龙小队",
+          "qty": 3,
+          "icon": 5
+        },
+        {
+          "name": "气球小队",
+          "qty": 4,
+          "icon": 2
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "thrower-ruinwitch-healersquad-healer",
+      "name": "投掷手 + 废墟女巫 + 天使混编",
+      "nameEn": "Thrower + Ruin Witch + Healer Squad + Healer",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "投掷手",
+          "qty": 8,
+          "icon": 8
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 3,
+          "icon": 7
+        },
+        {
+          "name": "天使小队",
+          "qty": 1,
+          "icon": 3
+        },
+        {
+          "name": "天使",
+          "qty": 3,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "superbowler-healer",
+      "name": "超级巨石投手 + 天使",
+      "nameEn": "Super Bowler + Healer",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "超级巨石投手",
+          "qty": 5,
+          "icon": 8
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "thrower-ruinwitch-healersquad",
+      "name": "投掷手 + 废墟女巫 + 天使小队",
+      "nameEn": "Thrower + Ruin Witch + Healer Squad",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "投掷手",
+          "qty": 9,
+          "icon": 8
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 4,
+          "icon": 7
+        },
+        {
+          "name": "天使小队",
+          "qty": 1,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "hog-rider-squad",
+      "name": "野猪骑士小队",
+      "nameEn": "Hog Rider Squad",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "野猪骑士小队",
+          "qty": 6,
+          "icon": 0
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "superyeti",
+      "name": "超级雪怪",
+      "nameEn": "Super Yeti",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "超级雪怪",
+          "qty": 9,
+          "icon": 6
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "rocketloon-healer-superminion",
+      "name": "火箭气球 + 天使 + 超级亡灵",
+      "nameEn": "Rocket Balloon + Healer + Super Minion",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "火箭气球",
+          "qty": 9,
+          "icon": 2
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "超级亡灵",
+          "qty": 5,
+          "icon": 4
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "superbowler-healer-ruinwitch",
+      "name": "超级巨石投手 + 天使 + 废墟女巫",
+      "nameEn": "Super Bowler + Healer + Ruin Witch",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "超级巨石投手",
+          "qty": 5,
+          "icon": 8
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 2,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "dragon-dragonrider-icehound",
+      "name": "飞龙 + 龙骑士 + 冰狗",
+      "nameEn": "Dragon + Dragon Rider + Ice Hound",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "飞龙",
+          "qty": 8,
+          "icon": 5
+        },
+        {
+          "name": "龙骑士",
+          "qty": 5,
+          "icon": 0
+        },
+        {
+          "name": "冰狗",
+          "qty": 1,
+          "icon": 6
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "dragon-dragonrider-rocketloon",
+      "name": "飞龙 + 龙骑士 + 火箭气球",
+      "nameEn": "Dragon + Dragon Rider + Rocket Balloon",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "飞龙",
+          "qty": 8,
+          "icon": 5
+        },
+        {
+          "name": "龙骑士",
+          "qty": 5,
+          "icon": 0
+        },
+        {
+          "name": "火箭气球",
+          "qty": 6,
+          "icon": 2
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "dragon-dragonrider",
+      "name": "飞龙 + 龙骑士",
+      "nameEn": "Dragon + Dragon Rider",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "飞龙",
+          "qty": 8,
+          "icon": 5
+        },
+        {
+          "name": "龙骑士",
+          "qty": 6,
+          "icon": 0
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "thrower-healer-ruinwitch-rootrider",
+      "name": "投掷手 + 天使 + 废墟女巫 + 根蔓骑士",
+      "nameEn": "Thrower + Healer + Ruin Witch + Root Rider",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "投掷手",
+          "qty": 8,
+          "icon": 8
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 2,
+          "icon": 7
+        },
+        {
+          "name": "根蔓骑士",
+          "qty": 2,
+          "icon": 1
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "rootrider-healer-rocketloon",
+      "name": "根蔓骑士 + 天使 + 火箭气球",
+      "nameEn": "Root Rider + Healer + Rocket Balloon",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "根蔓骑士",
+          "qty": 4,
+          "icon": 1
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "火箭气球",
+          "qty": 6,
+          "icon": 2
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "rootrider-healer-valkyrie",
+      "name": "根蔓骑士 + 天使 + 瓦基丽武神",
+      "nameEn": "Root Rider + Healer + Valkyrie",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "根蔓骑士",
+          "qty": 4,
+          "icon": 1
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "瓦基丽武神",
+          "qty": 5,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "rootrider-healer-ruinwitch",
+      "name": "根蔓骑士 + 天使 + 废墟女巫",
+      "nameEn": "Root Rider + Healer + Ruin Witch",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "根蔓骑士",
+          "qty": 4,
+          "icon": 1
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        },
+        {
+          "name": "废墟女巫",
+          "qty": 2,
+          "icon": 7
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "thrower-rootrider-healer",
+      "name": "投掷手 + 根蔓骑士 + 天使",
+      "nameEn": "Thrower + Root Rider + Healer",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "投掷手",
+          "qty": 8,
+          "icon": 8
+        },
+        {
+          "name": "根蔓骑士",
+          "qty": 4,
+          "icon": 1
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "superwitch-healer",
+      "name": "超级女巫 + 天使",
+      "nameEn": "Super Witch + Healer",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "超级女巫",
+          "qty": 3,
+          "icon": 7
+        },
+        {
+          "name": "天使",
+          "qty": 5,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "dragon",
+      "name": "纯飞龙",
+      "nameEn": "Dragon",
+      "category": "空军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "飞龙",
+          "qty": 15,
+          "icon": 5
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    },
+    {
+      "key": "superyeti-healer",
+      "name": "超级雪怪 + 天使",
+      "nameEn": "Super Yeti + Healer",
+      "category": "陆军",
+      "status": "已核实",
+      "units": [
+        {
+          "name": "超级雪怪",
+          "qty": 6,
+          "icon": 6
+        },
+        {
+          "name": "天使",
+          "qty": 4,
+          "icon": 3
+        }
+      ],
+      "hint": "数据来源：Goofy Goblins（2026-12-13 至 2026-12-19）"
+    }
+  ],
+  "stats": [
+    {
+      "army": "titan-healer-golemwitch",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 26.2,
+      "stars": 57.8,
+      "samples": 14467,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "4×皮卡泰坦小队",
+          "1×天使小队",
+          "1×石头女巫小队",
+          "1×守护者学徒",
+          "1×戈仑冰人",
+          "1×炸弹人小队",
+          "1×气球兵",
+          "3×弓箭手",
+          "1×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×冰块",
+          "4×复苏",
+          "2×冰冻"
+        ],
+        "ccTroops": [
+          "1×火箭气球",
+          "2×废墟女巫"
+        ],
+        "ccSpells": [
+          "1×狂暴",
+          "1×蔓生"
+        ],
+        "heroes": [
+          "蛮王：掘掘 · 蛇形手镯 / 暴雪战斧",
+          "女皇：冰霜怪 · 魔镜 / 动作人偶",
+          "大守护者：剧毒蜥蜴 · 永恒书卷 / 英雄火炬",
+          "龙公爵：凤凰 · 电击獠牙 / 复仇牌组"
+        ]
+      }
+    },
+    {
+      "army": "balloon-inferno-hound",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 20.8,
+      "stars": 66.6,
+      "samples": 11512,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "16×气球小队",
+          "3×地狱飞龙",
+          "1×冰狗",
+          "1×飞龙宝宝",
+          "4×亡灵",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×地震",
+          "1×毒药",
+          "2×图腾",
+          "3×冰冻",
+          "1×蔓生"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "1×地狱飞龙",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "4×急速"
+        ],
+        "heroes": [
+          "女皇：冰霜怪 · 动作人偶 / 巨型箭矢",
+          "大守护者：喷嚏精 · 永恒书卷 / 生命宝石",
+          "亡灵王子：贪婪乌鸦 · 暗黑皇冠 / 暗黑宝珠",
+          "龙公爵：凤凰 · 火箭背包 / 电击獠牙"
+        ]
+      }
+    },
+    {
+      "army": "titan-healer",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 13.1,
+      "stars": 56.2,
+      "samples": 7226,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "5×皮卡泰坦小队",
+          "1×天使小队",
+          "1×守护者学徒",
+          "2×超级炸弹人",
+          "1×戈仑冰人",
+          "2×法师",
+          "1×亡灵",
+          "1×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "2×冰块",
+          "2×冰冻",
+          "3×复苏",
+          "1×图腾"
+        ],
+        "ccTroops": [
+          "1×火箭气球",
+          "2×废墟女巫"
+        ],
+        "ccSpells": [
+          "1×狂暴",
+          "1×蔓生"
+        ],
+        "heroes": [
+          "蛮王：掘掘 · 蛇形手镯 / 暴雪战斧",
+          "女皇：冰霜怪 · 魔镜 / 动作人偶",
+          "大守护者：剧毒蜥蜴 · 英雄火炬 / 永恒书卷",
+          "龙公爵：凤凰 · 复仇牌组 / 电击獠牙"
+        ]
+      }
+    },
+    {
+      "army": "titan-healer-barch",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 5.7,
+      "stars": 58.7,
+      "samples": 3131,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "3×皮卡泰坦小队",
+          "1×天使小队",
+          "3×弓蛮小队",
+          "2×戈仑冰人",
+          "2×超级炸弹人",
+          "3×气球兵",
+          "1×飞龙宝宝",
+          "1×炸弹人小队",
+          "1×瓦基丽武神",
+          "2×法师",
+          "1×英雄猎手",
+          "4×弓箭手",
+          "2×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×骷髅",
+          "3×隐身",
+          "1×召回",
+          "2×狂暴",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×蔓生",
+          "1×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "titan-healer-ruinwitch",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 5.0,
+      "stars": 58.8,
+      "samples": 2756,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "4×皮卡泰坦小队",
+          "1×天使小队",
+          "2×废墟女巫",
+          "2×弓蛮小队",
+          "1×戈仑冰人",
+          "1×超级炸弹人",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "4×复苏",
+          "2×冰冻",
+          "1×图腾"
+        ],
+        "ccTroops": [
+          "3×超级武神"
+        ],
+        "ccSpells": [
+          "2×冰块",
+          "1×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "rocketloon-healer-druid",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 4.9,
+      "stars": 48.0,
+      "samples": 2712,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×火箭气球",
+          "5×天使",
+          "3×德鲁伊",
+          "2×烈焰熔炉",
+          "3×超级亡灵",
+          "2×戈仑冰人",
+          "1×雪怪",
+          "1×弓蛮小队",
+          "2×英雄猎手",
+          "4×炸弹人",
+          "1×炸弹人小队",
+          "6×弓箭手",
+          "1×亡灵",
+          "1×哥布林"
+        ],
+        "siege": "1×攻城烈焰车",
+        "spells": [
+          "3×隐身",
+          "5×地震",
+          "1×毒药",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "5×超级亡灵"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×召回",
+          "1×冰冻"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "balloon-hound-inferno",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 4.8,
+      "stars": 67.1,
+      "samples": 2644,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "12×气球小队",
+          "2×冰狗",
+          "3×地狱飞龙",
+          "2×飞龙宝宝",
+          "1×瓦基丽武神",
+          "1×气球兵",
+          "4×弓箭手",
+          "2×亡灵",
+          "1×法师"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "5×隐身",
+          "1×地震",
+          "2×图腾",
+          "2×冰冻",
+          "1×毒药"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "1×地狱飞龙",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "2×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-healer-ruinwitch",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 2.0,
+      "stars": 61.4,
+      "samples": 1129,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×投掷手",
+          "8×天使",
+          "3×废墟女巫",
+          "1×戈仑冰人",
+          "1×飞龙宝宝",
+          "1×超级炸弹人",
+          "1×气球兵",
+          "2×炸弹人",
+          "2×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×毒药",
+          "3×复苏",
+          "1×冰冻",
+          "1×蔓生",
+          "1×冰块"
+        ],
+        "ccTroops": [
+          "1×弓箭手",
+          "1×气球兵",
+          "3×火箭气球",
+          "2×戈仑冰人"
+        ],
+        "ccSpells": [
+          "3×图腾",
+          "1×冰冻"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "titan-ruinwitch",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 1.9,
+      "stars": 58.2,
+      "samples": 1025,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "6×皮卡泰坦小队",
+          "2×废墟女巫",
+          "1×守护者学徒",
+          "1×戈仑冰人",
+          "1×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×冰块",
+          "3×冰冻",
+          "3×复苏",
+          "1×骷髅"
+        ],
+        "ccTroops": [
+          "3×戈仑冰人",
+          "1×地狱飞龙"
+        ],
+        "ccSpells": [
+          "1×蔓生",
+          "2×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superyeti-ruinwitch",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 1.8,
+      "stars": 59.5,
+      "samples": 974,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "7×超级雪怪",
+          "2×废墟女巫",
+          "1×守护者学徒",
+          "1×戈仑冰人",
+          "1×飞龙宝宝",
+          "1×超级炸弹人",
+          "6×弓箭手",
+          "1×英雄猎手"
+        ],
+        "siege": "1×攻城训练营",
+        "spells": [
+          "1×冰块",
+          "2×图腾",
+          "3×复苏",
+          "1×骷髅",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "1×超级野蛮人",
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "2×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragons-balloon",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 1.4,
+      "stars": 62.8,
+      "samples": 759,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "3×飞龙小队",
+          "4×气球小队",
+          "4×火箭气球",
+          "5×弓箭手",
+          "1×气球兵",
+          "1×野蛮人"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×图腾",
+          "1×狂暴",
+          "3×冰冻",
+          "1×毒药",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "2×地狱飞龙",
+          "1×熔岩猎犬"
+        ],
+        "ccSpells": [
+          "2×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-ruinwitch-healersquad-healer",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 1.1,
+      "stars": 56.8,
+      "samples": 590,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×投掷手",
+          "3×废墟女巫",
+          "1×天使小队",
+          "3×天使",
+          "1×戈仑冰人",
+          "1×飞龙宝宝",
+          "2×气球兵",
+          "1×超级炸弹人",
+          "1×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "3×图腾",
+          "2×复苏",
+          "1×冰块",
+          "1×毒药",
+          "2×冰冻"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "2×戈仑冰人",
+          "1×根蔓骑士"
+        ],
+        "ccSpells": [
+          "2×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superbowler-healer",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 1.0,
+      "stars": 49.7,
+      "samples": 573,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "5×超级巨石投手",
+          "5×天使",
+          "2×戈仑冰人",
+          "3×超级炸弹人",
+          "4×气球兵",
+          "2×飞龙宝宝",
+          "1×守护者学徒",
+          "1×瓦基丽武神",
+          "2×法师",
+          "1×英雄猎手",
+          "4×弓箭手",
+          "1×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "3×隐身",
+          "3×狂暴",
+          "1×图腾",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "3×气球兵",
+          "3×戈仑冰人"
+        ],
+        "ccSpells": [
+          "1×召回",
+          "2×毒药"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-ruinwitch-healersquad",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 0.8,
+      "stars": 60.1,
+      "samples": 441,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×投掷手",
+          "4×废墟女巫",
+          "1×天使小队",
+          "1×戈仑冰人",
+          "5×炸弹人",
+          "1×超级炸弹人",
+          "6×弓箭手",
+          "1×气球兵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×冰冻",
+          "3×图腾",
+          "1×蔓生",
+          "1×毒药",
+          "1×复苏",
+          "2×冰块"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "2×戈仑冰人",
+          "1×超级武神"
+        ],
+        "ccSpells": [
+          "2×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "hog-rider-squad",
+      "lv": 19,
+      "range": "top1000",
+      "usage": 0.7,
+      "stars": 68.0,
+      "samples": 362,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，全球前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "6×野猪骑士小队",
+          "2×弓蛮小队",
+          "1×守护者学徒",
+          "1×瓦基丽武神",
+          "1×英雄猎手",
+          "6×弓箭手",
+          "2×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "3×地震",
+          "1×图腾",
+          "2×疗伤",
+          "3×冰冻"
+        ],
+        "ccTroops": [
+          "2×矿工",
+          "2×超级矿工"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×蔓生",
+          "1×毒药"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superbowler-healer",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 21.6,
+      "stars": 27.3,
+      "samples": 1372,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "6×超级巨石投手",
+          "5×天使",
+          "2×戈仑冰人",
+          "1×守护者学徒",
+          "2×超级炸弹人",
+          "2×英雄猎手",
+          "2×气球兵",
+          "1×飞龙宝宝",
+          "2×弓箭手",
+          "1×亡灵"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "5×隐身",
+          "2×狂暴",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×复苏",
+          "2×图腾"
+        ],
+        "heroes": [
+          "蛮王",
+          "女皇",
+          "大守护者",
+          "龙公爵"
+        ]
+      }
+    },
+    {
+      "army": "thrower-healer-ruinwitch",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 16.7,
+      "stars": 27.3,
+      "samples": 1060,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×投掷手",
+          "8×天使",
+          "2×废墟女巫",
+          "2×超级炸弹人",
+          "1×戈仑冰人",
+          "2×超级野蛮人",
+          "1×飞龙宝宝",
+          "1×气球兵",
+          "1×亡灵",
+          "2×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×冰冻",
+          "4×复苏",
+          "2×图腾"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "3×戈仑冰人"
+        ],
+        "ccSpells": [
+          "1×毒药",
+          "1×图腾",
+          "2×冰块"
+        ],
+        "heroes": [
+          "蛮王：灵狐 · 尖刺足球 / 地震靴",
+          "女皇：冰霜怪 · 魔镜 / 动作人偶",
+          "大守护者：喷嚏精 · 狂暴宝石 / 生命宝石",
+          "龙公爵：凤凰 · 复仇牌组 / 电击獠牙"
+        ]
+      }
+    },
+    {
+      "army": "superyeti-ruinwitch",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 10.7,
+      "stars": 36.8,
+      "samples": 682,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×超级雪怪",
+          "2×废墟女巫",
+          "1×守护者学徒"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "5×复苏",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "2×弓箭手",
+          "1×火箭气球",
+          "3×戈仑冰人"
+        ],
+        "ccSpells": [
+          "2×复苏"
+        ],
+        "heroes": [
+          "蛮王：灵狐 · 暴雪战斧 / 地震靴",
+          "女皇：掘掘 · 动作人偶 / 魔镜",
+          "大守护者：剧毒蜥蜴 · 英雄火炬 / 狂暴宝石",
+          "龙公爵：凤凰 · 电击獠牙 / 复仇牌组"
+        ]
+      }
+    },
+    {
+      "army": "superyeti",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 6.8,
+      "stars": 38.2,
+      "samples": 435,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×超级雪怪",
+          "1×守护者学徒",
+          "1×戈仑冰人",
+          "2×弓箭手"
+        ],
+        "siege": "1×攻城训练营",
+        "spells": [
+          "1×狂暴",
+          "3×冰冻",
+          "3×复苏"
+        ],
+        "ccTroops": [
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×毒药",
+          "1×冰冻",
+          "1×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "balloon-inferno-hound",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 6.5,
+      "stars": 47.6,
+      "samples": 414,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "16×气球小队",
+          "3×地狱飞龙",
+          "1×冰狗",
+          "4×亡灵",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×地震",
+          "3×图腾",
+          "3×冰冻",
+          "1×蔓生"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "1×毒药",
+          "3×急速"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "rocketloon-healer-superminion",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 5.9,
+      "stars": 31.1,
+      "samples": 373,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×火箭气球",
+          "5×天使",
+          "5×超级亡灵",
+          "2×烈焰熔炉",
+          "2×德鲁伊",
+          "2×戈仑冰人",
+          "1×雪怪",
+          "2×英雄猎手",
+          "6×炸弹人",
+          "1×气球兵",
+          "3×弓箭手",
+          "1×亡灵"
+        ],
+        "siege": "1×攻城烈焰车",
+        "spells": [
+          "3×隐身",
+          "1×毒药",
+          "5×地震",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×召回",
+          "2×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superbowler-healer-ruinwitch",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 5.6,
+      "stars": 28.5,
+      "samples": 354,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "5×超级巨石投手",
+          "5×天使",
+          "2×废墟女巫",
+          "2×戈仑冰人",
+          "3×超级炸弹人",
+          "1×守护者学徒",
+          "1×气球兵",
+          "1×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×狂暴",
+          "1×复苏",
+          "2×图腾",
+          "1×毒药",
+          "2×冰冻",
+          "2×冰块"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "2×戈仑冰人",
+          "1×超级武神"
+        ],
+        "ccSpells": [
+          "2×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider-icehound",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 4.9,
+      "stars": 29.8,
+      "samples": 312,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×飞龙",
+          "5×龙骑士",
+          "1×冰狗",
+          "3×火箭气球",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×狂暴",
+          "3×图腾",
+          "2×冰冻",
+          "2×复苏"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×超级飞龙"
+        ],
+        "ccSpells": [
+          "2×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "balloon-hound-inferno",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 2.7,
+      "stars": 40.1,
+      "samples": 172,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "11×气球小队",
+          "2×冰狗",
+          "3×地狱飞龙",
+          "3×飞龙宝宝",
+          "1×亡灵小队",
+          "3×亡灵",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×冰块",
+          "1×地震",
+          "2×图腾",
+          "2×冰冻",
+          "1×毒药",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "1×雷电",
+          "1×急速",
+          "1×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider-rocketloon",
+      "lv": 18,
+      "range": "top1000",
+      "usage": 2.7,
+      "stars": 21.5,
+      "samples": 172,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH18 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×飞龙",
+          "5×龙骑士",
+          "6×火箭气球",
+          "1×地狱飞龙",
+          "2×弓箭手",
+          "1×亡灵"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "2×复苏",
+          "2×图腾",
+          "1×蔓生",
+          "1×冰冻",
+          "1×狂暴"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×超级飞龙"
+        ],
+        "ccSpells": [
+          "3×冰块",
+          "1×毒药"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-healer-ruinwitch",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 45.2,
+      "stars": 56.3,
+      "samples": 5236,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "10×投掷手",
+          "5×天使",
+          "2×废墟女巫",
+          "2×戈仑冰人",
+          "2×超级炸弹人",
+          "1×英雄猎手",
+          "1×气球兵",
+          "1×弓箭手"
+        ],
+        "siege": "1×滚木战车",
+        "spells": [
+          "1×毒药",
+          "1×蔓生",
+          "2×图腾",
+          "2×冰冻",
+          "2×复苏"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "3×戈仑冰人"
+        ],
+        "ccSpells": [
+          "3×冰块"
+        ],
+        "heroes": [
+          "蛮王",
+          "女皇",
+          "大守护者",
+          "龙公爵"
+        ]
+      }
+    },
+    {
+      "army": "rocketloon-healer-superminion",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 12.1,
+      "stars": 45.9,
+      "samples": 1404,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×火箭气球",
+          "5×天使",
+          "5×超级亡灵",
+          "2×烈焰熔炉",
+          "2×德鲁伊",
+          "2×戈仑冰人",
+          "3×英雄猎手",
+          "6×炸弹人",
+          "3×亡灵",
+          "4×弓箭手"
+        ],
+        "siege": "1×攻城烈焰车",
+        "spells": [
+          "3×隐身",
+          "5×地震",
+          "1×召回",
+          "1×毒药"
+        ],
+        "ccTroops": [
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": [
+          "蛮王：灵狐 · 尖刺足球 / 木马",
+          "女皇：冰霜怪 · 巨型箭矢 / 动作人偶",
+          "大守护者：喷嚏精 · 火球 / 狂暴宝石",
+          "龙公爵：凤凰 · 复仇牌组 / 火箭背包"
+        ]
+      }
+    },
+    {
+      "army": "superbowler-healer",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 7.6,
+      "stars": 37.7,
+      "samples": 887,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "6×超级巨石投手",
+          "5×天使",
+          "2×戈仑冰人",
+          "1×废墟女巫",
+          "1×守护者学徒",
+          "1×超级炸弹人",
+          "1×气球兵",
+          "1×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×狂暴",
+          "2×复苏",
+          "1×图腾"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "1×戈仑冰人",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": [
+          "蛮王：掘掘 · 地震靴 / 尖刺足球",
+          "女皇：冰霜怪 · 动作人偶 / 巨型箭矢",
+          "大守护者：剧毒蜥蜴 · 英雄火炬 / 永恒书卷",
+          "龙公爵：凤凰 · 烈焰之心 / 复仇牌组"
+        ]
+      }
+    },
+    {
+      "army": "balloon-inferno-hound",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 4.2,
+      "stars": 47.6,
+      "samples": 489,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "14×气球小队",
+          "4×地狱飞龙",
+          "1×冰狗",
+          "7×亡灵",
+          "2×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×地震",
+          "3×冰冻",
+          "2×图腾",
+          "1×蔓生",
+          "1×毒药"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "3×急速"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superyeti",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 3.7,
+      "stars": 65.0,
+      "samples": 434,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×超级雪怪",
+          "1×守护者学徒",
+          "2×亡灵",
+          "1×弓箭手"
+        ],
+        "siege": "1×攻城训练营",
+        "spells": [
+          "5×复苏",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "1×超级武神",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "3×冰冻"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider-icehound",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 3.7,
+      "stars": 45.8,
+      "samples": 428,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×飞龙",
+          "5×龙骑士",
+          "1×冰狗",
+          "1×飞龙宝宝",
+          "2×亡灵",
+          "1×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×冰冻",
+          "1×狂暴",
+          "2×蔓生",
+          "2×图腾",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×超级飞龙"
+        ],
+        "ccSpells": [
+          "2×冰冻",
+          "1×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 3.0,
+      "stars": 41.1,
+      "samples": 343,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×飞龙",
+          "6×龙骑士",
+          "1×熔岩猎犬"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "4×图腾",
+          "2×复苏",
+          "1×狂暴",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "1×冰块",
+          "1×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superyeti-ruinwitch",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 2.8,
+      "stars": 64.4,
+      "samples": 323,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "7×超级雪怪",
+          "2×废墟女巫",
+          "1×守护者学徒",
+          "1×戈仑冰人",
+          "1×超级炸弹人"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×图腾",
+          "1×冰冻",
+          "1×毒药",
+          "3×复苏",
+          "2×冰块"
+        ],
+        "ccTroops": [
+          "1×超级巨人",
+          "3×戈仑冰人"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×弹跳"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider-rocketloon",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 1.5,
+      "stars": 46.7,
+      "samples": 169,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×飞龙",
+          "5×龙骑士",
+          "6×火箭气球",
+          "2×亡灵",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×蔓生",
+          "2×冰块",
+          "1×狂暴",
+          "1×毒药",
+          "2×复苏"
+        ],
+        "ccTroops": [
+          "1×地狱飞龙",
+          "1×超级飞龙"
+        ],
+        "ccSpells": [
+          "1×冰冻",
+          "2×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-healer-ruinwitch-rootrider",
+      "lv": 17,
+      "range": "top1000",
+      "usage": 1.3,
+      "stars": 51.3,
+      "samples": 150,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH17 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×投掷手",
+          "5×天使",
+          "2×废墟女巫",
+          "2×根蔓骑士",
+          "1×守护者学徒",
+          "1×烈焰熔炉",
+          "2×气球兵",
+          "2×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "3×冰冻",
+          "3×复苏",
+          "1×毒药",
+          "1×冰块"
+        ],
+        "ccTroops": [
+          "1×弓箭手",
+          "1×巨石投手",
+          "3×投掷手"
+        ],
+        "ccSpells": [
+          "3×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-healer-ruinwitch",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 50.4,
+      "stars": 62.4,
+      "samples": 6110,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "10×投掷手",
+          "5×天使",
+          "2×废墟女巫",
+          "2×超级炸弹人",
+          "1×戈仑冰人",
+          "1×气球兵",
+          "2×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "2×图腾",
+          "1×蔓生",
+          "2×冰冻",
+          "1×毒药",
+          "2×复苏"
+        ],
+        "ccTroops": [
+          "1×戈仑冰人",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "3×冰块"
+        ],
+        "heroes": [
+          "蛮王",
+          "女皇",
+          "大守护者",
+          "龙公爵"
+        ]
+      }
+    },
+    {
+      "army": "rocketloon-healer-superminion",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 8.4,
+      "stars": 60.3,
+      "samples": 1017,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "9×火箭气球",
+          "5×天使",
+          "5×超级亡灵",
+          "2×烈焰熔炉",
+          "2×德鲁伊",
+          "3×气球兵",
+          "1×戈仑冰人",
+          "2×英雄猎手",
+          "3×炸弹人",
+          "2×弓箭手"
+        ],
+        "siege": "1×攻城烈焰车",
+        "spells": [
+          "3×隐身",
+          "1×召回",
+          "5×地震",
+          "1×毒药"
+        ],
+        "ccTroops": [
+          "2×弓箭手",
+          "2×超级矿工"
+        ],
+        "ccSpells": [
+          "1×复苏",
+          "1×图腾"
+        ],
+        "heroes": [
+          "蛮王：灵狐 · 木马 / 尖刺足球",
+          "女皇：冰霜怪 · 巨型箭矢 / 动作人偶",
+          "大守护者：独角兽 · 火球 / 狂暴宝石",
+          "龙公爵：凤凰 · 复仇牌组 / 火箭背包"
+        ]
+      }
+    },
+    {
+      "army": "rootrider-healer-rocketloon",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 8.0,
+      "stars": 57.4,
+      "samples": 969,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "4×根蔓骑士",
+          "5×天使",
+          "6×火箭气球",
+          "2×戈仑冰人",
+          "5×超级野蛮人",
+          "3×瓦基丽武神",
+          "1×守护者学徒",
+          "1×飞龙宝宝",
+          "1×英雄猎手",
+          "1×气球兵",
+          "2×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "4×隐身",
+          "1×召回",
+          "3×地震",
+          "1×蔓生"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "3×地狱飞龙"
+        ],
+        "ccSpells": [
+          "1×冰冻",
+          "2×图腾"
+        ],
+        "heroes": [
+          "女皇：冰霜怪 · 巨型箭矢 / 动作人偶",
+          "大守护者：剧毒蜥蜴 · 永恒书卷 / 狂暴宝石",
+          "飞盾战神：独角兽 · 火箭长矛 / 电击战靴",
+          "龙公爵：凤凰 · 烈焰之心 / 火箭背包"
+        ]
+      }
+    },
+    {
+      "army": "rootrider-healer-valkyrie",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 6.8,
+      "stars": 56.2,
+      "samples": 824,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "4×根蔓骑士",
+          "5×天使",
+          "5×瓦基丽武神",
+          "4×火箭气球",
+          "2×戈仑冰人",
+          "5×超级野蛮人",
+          "1×守护者学徒",
+          "2×英雄猎手",
+          "6×弓箭手",
+          "1×气球兵"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "5×隐身",
+          "1×召回",
+          "1×冰冻",
+          "3×地震"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "3×地狱飞龙"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×蔓生"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superbowler-healer",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 3.6,
+      "stars": 52.4,
+      "samples": 441,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "5×超级巨石投手",
+          "5×天使",
+          "1×废墟女巫",
+          "1×守护者学徒",
+          "2×超级炸弹人",
+          "1×戈仑冰人",
+          "2×气球兵",
+          "1×英雄猎手",
+          "1×法师",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "2×狂暴",
+          "2×复苏",
+          "2×图腾",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "1×戈仑冰人",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 3.2,
+      "stars": 52.3,
+      "samples": 388,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×飞龙",
+          "6×龙骑士",
+          "5×亡灵"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×狂暴",
+          "1×冰冻",
+          "2×蔓生",
+          "2×复苏"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "1×超级飞龙"
+        ],
+        "ccSpells": [
+          "3×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "rootrider-healer-ruinwitch",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 1.8,
+      "stars": 69.0,
+      "samples": 216,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "4×根蔓骑士",
+          "5×天使",
+          "2×废墟女巫",
+          "4×瓦基丽武神",
+          "2×戈仑冰人",
+          "3×火箭气球",
+          "1×守护者学徒",
+          "2×气球兵",
+          "2×弓箭手"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "3×隐身",
+          "1×召回",
+          "3×地震",
+          "1×冰块",
+          "1×蔓生"
+        ],
+        "ccTroops": [
+          "2×弓箭手",
+          "6×瓦基丽武神"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superyeti",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 1.8,
+      "stars": 62.4,
+      "samples": 213,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "6×超级雪怪",
+          "2×德鲁伊",
+          "2×戈仑冰人",
+          "1×守护者学徒",
+          "2×超级炸弹人",
+          "3×法师"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "1×狂暴",
+          "1×冰冻",
+          "4×复苏"
+        ],
+        "ccTroops": [
+          "1×戈仑冰人",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "1×毒药",
+          "2×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon-dragonrider-icehound",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 1.6,
+      "stars": 54.0,
+      "samples": 200,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "7×飞龙",
+          "5×龙骑士",
+          "1×冰狗",
+          "1×飞龙宝宝",
+          "1×法师",
+          "1×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×骷髅",
+          "4×图腾",
+          "1×狂暴",
+          "1×蔓生",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "2×龙骑士"
+        ],
+        "ccSpells": [
+          "2×冰冻",
+          "1×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "thrower-rootrider-healer",
+      "lv": 16,
+      "range": "top1000",
+      "usage": 1.0,
+      "stars": 43.2,
+      "samples": 125,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH16 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "8×投掷手",
+          "4×根蔓骑士",
+          "5×天使",
+          "1×守护者学徒",
+          "1×戈仑冰人",
+          "1×气球兵",
+          "2×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×地震",
+          "1×蔓生",
+          "3×复苏"
+        ],
+        "ccTroops": [
+          "1×弓箭手",
+          "1×气球兵",
+          "1×瓦基丽武神",
+          "2×雪怪"
+        ],
+        "ccSpells": [
+          "3×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "rootrider-healer-rocketloon",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 32.1,
+      "stars": 47.6,
+      "samples": 2866,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "4×根蔓骑士",
+          "5×天使",
+          "5×火箭气球",
+          "4×瓦基丽武神",
+          "2×戈仑冰人",
+          "1×守护者学徒",
+          "3×超级野蛮人",
+          "2×气球兵",
+          "1×飞龙宝宝",
+          "1×英雄猎手",
+          "2×亡灵",
+          "3×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "5×隐身",
+          "1×召回",
+          "2×地震",
+          "1×蔓生"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "3×地狱飞龙"
+        ],
+        "ccSpells": [
+          "1×地震",
+          "2×图腾"
+        ],
+        "heroes": [
+          "女皇",
+          "大守护者",
+          "飞盾战神",
+          "龙公爵"
+        ]
+      }
+    },
+    {
+      "army": "rocketloon-healer-superminion",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 23.4,
+      "stars": 45.8,
+      "samples": 2091,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "10×火箭气球",
+          "5×天使",
+          "5×超级亡灵",
+          "2×烈焰熔炉",
+          "3×英雄猎手",
+          "1×德鲁伊",
+          "1×戈仑冰人",
+          "6×炸弹人",
+          "1×野猪骑士",
+          "2×亡灵",
+          "4×弓箭手"
+        ],
+        "siege": "1×攻城烈焰车",
+        "spells": [
+          "3×隐身",
+          "5×地震",
+          "1×毒药",
+          "1×召回"
+        ],
+        "ccTroops": [
+          "1×亡灵",
+          "4×超级亡灵"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": [
+          "蛮王：掘掘 · 木马 / 尖刺足球",
+          "女皇：冰霜怪 · 巨型箭矢 / 动作人偶",
+          "大守护者：独角兽 · 火球 / 狂暴宝石",
+          "龙公爵：凤凰 · 复仇牌组 / 火箭背包"
+        ]
+      }
+    },
+    {
+      "army": "rootrider-healer-valkyrie",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 20.0,
+      "stars": 47.4,
+      "samples": 1782,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "5×根蔓骑士",
+          "5×天使",
+          "5×瓦基丽武神",
+          "1×雷电泰坦",
+          "2×戈仑冰人",
+          "1×守护者学徒",
+          "2×火箭气球",
+          "2×气球兵",
+          "1×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "4×隐身",
+          "1×召回",
+          "3×地震",
+          "1×狂暴"
+        ],
+        "ccTroops": [
+          "2×弓箭手",
+          "3×投掷手"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": [
+          "女皇：独角兽 · 巨型箭矢 / 动作人偶",
+          "大守护者：冰霜怪 · 狂暴宝石 / 永恒书卷",
+          "飞盾战神：莱希 · 火箭长矛 / 电击战靴",
+          "龙公爵：凤凰 · 烈焰之心 / 火箭背包"
+        ]
+      }
+    },
+    {
+      "army": "dragon-dragonrider",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 4.2,
+      "stars": 30.9,
+      "samples": 372,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "11×飞龙",
+          "4×龙骑士"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "1×蔓生",
+          "1×狂暴",
+          "3×复苏",
+          "1×冰冻"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "1×飞龙",
+          "1×龙骑士"
+        ],
+        "ccSpells": [
+          "3×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superbowler-healer",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 2.3,
+      "stars": 51.2,
+      "samples": 203,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "5×超级巨石投手",
+          "5×天使",
+          "1×雷电泰坦",
+          "2×戈仑冰人",
+          "2×超级炸弹人",
+          "1×飞龙宝宝",
+          "1×英雄猎手",
+          "1×气球兵",
+          "1×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×冰块",
+          "3×狂暴",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "1×气球兵",
+          "3×戈仑冰人"
+        ],
+        "ccSpells": [
+          "1×冰块",
+          "2×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superwitch-healer",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 2.2,
+      "stars": 53.1,
+      "samples": 196,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "3×超级女巫",
+          "5×天使",
+          "2×戈仑冰人",
+          "5×气球兵",
+          "1×守护者学徒",
+          "1×烈焰熔炉",
+          "2×超级炸弹人",
+          "1×飞龙宝宝",
+          "1×英雄猎手",
+          "3×弓箭手",
+          "1×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "3×隐身",
+          "2×地震",
+          "2×冰块",
+          "1×冰冻",
+          "1×毒药",
+          "1×复苏"
+        ],
+        "ccTroops": [
+          "3×气球兵",
+          "1×超级雪怪"
+        ],
+        "ccSpells": [
+          "3×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superyeti",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 1.8,
+      "stars": 51.9,
+      "samples": 160,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "7×超级雪怪",
+          "2×德鲁伊",
+          "1×守护者学徒",
+          "2×瓦基丽武神",
+          "1×英雄猎手",
+          "1×弓箭手"
+        ],
+        "siege": "1×攻城训练营",
+        "spells": [
+          "1×冰块",
+          "5×复苏"
+        ],
+        "ccTroops": [
+          "1×超级矿工",
+          "1×废墟女巫"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×冰冻",
+          "1×骷髅"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "dragon",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 1.7,
+      "stars": 24.7,
+      "samples": 154,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "15×飞龙",
+          "3×气球兵",
+          "1×巨人"
+        ],
+        "siege": "1×攻城飞艇",
+        "spells": [
+          "1×狂暴",
+          "3×镜像"
+        ],
+        "ccTroops": [
+          "1×超级雪怪",
+          "1×超级亡灵",
+          "1×亡灵",
+          "1×弓箭手"
+        ],
+        "ccSpells": [
+          "1×毒药",
+          "1×冰冻",
+          "1×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "balloon-hound-inferno",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 1.1,
+      "stars": 44.6,
+      "samples": 101,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "13×气球小队",
+          "3×地狱飞龙",
+          "1×冰狗",
+          "2×飞龙宝宝",
+          "7×弓箭手"
+        ],
+        "siege": "1×空中战车",
+        "spells": [
+          "3×地震",
+          "3×冰冻",
+          "2×急速",
+          "1×毒药",
+          "1×蔓生"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "1×冰狗"
+        ],
+        "ccSpells": [
+          "3×图腾"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "superyeti-healer",
+      "lv": 15,
+      "range": "top1000",
+      "usage": 1.1,
+      "stars": 27.3,
+      "samples": 99,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，TH15 前1000)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实",
+      "loadout": {
+        "troops": [
+          "6×超级雪怪",
+          "4×天使",
+          "2×戈仑冰人",
+          "2×超级炸弹人",
+          "1×英雄猎手",
+          "1×亡灵"
+        ],
+        "siege": "1×部队发射车",
+        "spells": [
+          "4×地震",
+          "2×复苏",
+          "3×冰块"
+        ],
+        "ccTroops": [
+          "2×气球兵",
+          "2×飞龙"
+        ],
+        "ccSpells": [
+          "1×图腾",
+          "1×复苏"
+        ],
+        "heroes": []
+      }
+    },
+    {
+      "army": "titan-healer-golemwitch",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 17.5,
+      "stars": 45.9,
+      "samples": 113384,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "balloon-inferno-hound",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 17.0,
+      "stars": 43.0,
+      "samples": 109594,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "superbowler-healer",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 11.0,
+      "stars": 25.6,
+      "samples": 71036,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "titan-healer",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 6.1,
+      "stars": 42.5,
+      "samples": 39730,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "balloon-hound-inferno",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 5.2,
+      "stars": 41.5,
+      "samples": 33922,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "superyeti-ruinwitch",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 5.0,
+      "stars": 37.1,
+      "samples": 32370,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "thrower-healer-ruinwitch",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 4.5,
+      "stars": 37.7,
+      "samples": 29322,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "rocketloon-healer-superminion",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 4.0,
+      "stars": 30.1,
+      "samples": 25630,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "titan-healer-ruinwitch",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 3.6,
+      "stars": 45.1,
+      "samples": 23574,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    },
+    {
+      "army": "superbowler-healer-ruinwitch",
+      "lv": 0,
+      "range": "legend1",
+      "usage": 2.5,
+      "stars": 31.1,
+      "samples": 16275,
+      "source": "Goofy Goblins (goofygoblins.gg/meta，传奇1 · 646,337 场)",
+      "statTime": "2026-12-13 至 2026-12-19",
+      "status": "已核实"
+    }
+  ]
+}

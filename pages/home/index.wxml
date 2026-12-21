@@ -1,0 +1,20 @@
+<view class="screen">
+<view class="hero" bindtap="rank" hover-class="pressed">
+<image class="scene" src="/assets/home-hero.webp" mode="aspectFill"/><view class="shade"></view>
+<view class="herotxt"><view class="gold flex gap eyebrow"><image class="ic" src="/assets/cup-a.png"/>传奇1 · 实测流派榜</view>
+<view class="big">传奇1 进攻流派</view><view class="sub">对比使用率与三星率</view>
+<view class="go">查看流派榜　›</view></view></view>
+<view class="shortcuts flex"><button class="grow col" wx:for="{{shortcuts}}" wx:key="*this" bindtap="shortcut" data-i="{{index}}"><image src="{{icons[index]}}" class="shortcut"/>{{item}}</button></view>
+<view class="panel code">
+<image class="code-logo" src="/assets/coc-logo.webp" mode="aspectFit"/>
+<view class="code-shade"></view>
+<view class="code-inner">
+<view class="between code-top"><view class="h3 flex gap"><image class="ic" src="/assets/shield-a.png"/>创作者代码</view><text class="{{bind.urgent?'gold':'teal'}} note">{{bind.text}}</text></view>
+<view class="between codeLine"><text class="mono">{{code}}</text><button class="primary compact code-btn" bindtap="copyCode">复制代码</button></view>
+<button class="between tutorial" bindtap="openBind"><text class="note">本机确认后 7 天内可复制方案</text><text class="gold">{{bind.valid?'查看教程':'去绑定'}}  ›</text></button></view></view>
+<view class="heading between"><view class="h2">活动倒计时　<text class="small">演示</text></view><button class="note" bindtap="expand">{{more?'收起':'全部 6 项'}}<image class="sm" src="/assets/{{more?'up':'down'}}.png"/></button></view>
+<view class="cells"><view class="panel flex gap evt" wx:for="{{events}}" wx:key="title"><image src="{{item.iconSrc||('/assets/unit'+item.icon+'.png')}}" class="eventic"/><view class="grow"><view class="note">{{item.title}}</view><view class="clock">{{item.left}}</view></view></view></view>
+<view class="heading between"><view class="h2">传奇1 热门阵容</view><button class="note" bindtap="all">查看全部<image class="sm" src="/assets/right.png"/></button></view>
+<view class="cells"><zx-card wx:for="{{hot}}" wx:key="id" item="{{item}}" grid="{{true}}" bind:open="detail"/></view>
+<view class="end">阵型小站 · 本地演示，数据与图例均为模拟</view>
+<zx-binder id="binder" bind:updated="refresh"/></view>

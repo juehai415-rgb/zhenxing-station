@@ -1,0 +1,1 @@
+<view class="squad flex"><view wx:for="{{units}}" wx:key="icon" class="unit"><view class="slot"><image class="pic" src="{{item.iconSrc||('/assets/unit'+item.icon+'.png')}}"/><text wx:if="{{labels}}" class="qty">×{{item.qty}}</text></view><view wx:if="{{labels}}" class="small caption">{{item.name}}</view></view></view>

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "方案详情",
+  "usingComponents": {
+    "zx-binder": "/components/binder/index",
+    "zx-squad": "/components/squad/index"
+  }
+}

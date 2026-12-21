@@ -1,0 +1,1 @@
+<view class="filters flex"><button wx:for="{{items}}" wx:key="*this" bindtap="choose" data-i="{{index}}" class="chip"><view class="chipin center {{value===index?'sel':''}}">{{item}}</view></button></view>

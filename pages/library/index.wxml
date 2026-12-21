@@ -1,0 +1,19 @@
+<view class="screen">
+<view class="fix"><view class="lib-hero between">
+<image class="lib-hero-bg" src="/assets/library-hero.webp" mode="aspectFill"/>
+<view class="lib-hero-shade"></view>
+<view class="lib-hero-left col">
+<text class="lib-eyebrow">COC · 国际服实测阵型</text>
+<view class="tabs"><view class="tab sel lib-title">阵容</view></view>
+</view></view>
+<button wx:if="{{!search}}" class="lib-search flex gap" aria-label="搜索" bindtap="search"><image class="sm lib-sic" src="/assets/search.png"/><text class="lib-stxt">搜索阵型名称、标签或服务器</text></button>
+<view class="flex gap section" wx:if="{{search}}"><input class="form grow" value="{{query}}" placeholder="搜阵型名称、标签或服务器" bindinput="input" maxlength="36" focus="{{true}}"/><button class="gold" bindtap="search">取消</button></view>
+<zx-filters items="{{levelTabs}}" value="{{lev}}" data-key="lev" bind:choose="change"/>
+<zx-filters items="{{options}}" value="{{cat}}" data-key="cat" bind:choose="change"/>
+<view class="between note"><text>{{items.length}} 组阵容 · 13–19 本</text><view class="flex spaced">
+<button class="flex" bindtap="choose" data-key="server">{{servers[server]}}<image class="sm" src="/assets/down.png"/></button>
+<button class="flex" bindtap="choose" data-key="order"><image class="sm" src="/assets/sort.png"/>{{orders[order]}}</button>
+</view></view></view>
+<view wx:if="{{items.length}}" class="{{grid?'cells':'rows'}}"><zx-card wx:for="{{items}}" wx:key="id" item="{{item}}" grid="{{grid}}" bind:open="detail"/></view>
+<view wx:else class="empty">没找到符合条件的阵容<button class="secondary compact" bindtap="reset">清空筛选</button></view>
+<view class="end">13–19 本为真实国际服阵型图与导入链接（clashofclans-layouts.com）</view></view>

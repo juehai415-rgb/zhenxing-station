@@ -1,0 +1,9 @@
+<view wx:if="{{item}}" class="entry {{grid?'vertical':''}}" bindtap="open" hover-class="pressed" role="button" aria-label="{{item.title}} {{item.server}}">
+<view class="picbox {{item.type?'army':''}}"><image class="photo" src="{{item.image}}" mode="{{item.type?'aspectFit':'aspectFill'}}"/><view class="minis" wx:if="{{item.type}}"><image wx:for="{{item.units}}" wx:for-item="unit" wx:key="icon" wx:if="{{index>0}}" class="mini" src="{{unit.iconSrc||('/assets/unit'+unit.icon+'.png')}}"/></view><view wx:if="{{item.pin}}" class="pin {{item.i===0?'chosen':''}}">{{item.pin}}</view></view>
+<view class="words grow">
+<view class="h3 title">{{item.title}}</view>
+<view class="note flex"><image class="sm" src="/assets/base.png"/><text>{{item.lv}} 本</text><text class="dot">·</text><text class="{{item.server==='国际服'?'gold':''}}">{{item.server}}</text></view>
+<view class="small flex metrics"><image class="sm" src="/assets/copy.png"/>{{item.copies}}<image class="sm" src="/assets/heart{{item.liked?'-a':''}}.png"/>{{item.likes}}<block wx:if="{{!grid}}"><image class="sm" src="/assets/clock.png"/>{{item.shortDate}}</block></view>
+<view class="flex pills"><text class="label" wx:for="{{item.tags}}" wx:key="*this">{{item}}</text></view></view>
+<image wx:if="{{!grid}}" class="sm arrow" src="/assets/right.png"/>
+</view>

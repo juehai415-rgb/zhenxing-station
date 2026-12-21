@@ -1,0 +1,1 @@
+.filters{gap:10rpx}.chip{flex:1;min-height:86rpx}.chipin{background:#21242b;border-radius:18rpx;width:100%;min-height:62rpx;font-size:26rpx;color:#c7cbd6;white-space:nowrap;line-height:1.2}.chipin.sel{background:#ffbf51;color:#291b07;font-weight:700}

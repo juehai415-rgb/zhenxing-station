@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "我的",
+  "usingComponents": {
+    "zx-card": "/components/card/index",
+    "zx-binder": "/components/binder/index"
+  }
+}

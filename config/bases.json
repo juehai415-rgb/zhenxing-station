@@ -1,0 +1,683 @@
+{
+  "schema": 1,
+  "source": "clashofclans-layouts.com",
+  "collectedAt": "2026-12-20",
+  "note": "全部为国际服真实导入链接（link.clashofclans.com）及对应实拍缩略图，国服与国际服不互通。",
+  "bases": [
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯防二星 (#19)",
+      "tags": [
+        "传奇1",
+        "防二星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH_RHEuYujfLIaZpV0WIoNw",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_19.html",
+      "image": "/assets/bases/th19_defence_19.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本部落战联赛防空 (#38)",
+      "tags": [
+        "传奇1",
+        "防空",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH_8BkMVgWZEQdGFIKgXGJb",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_38.html",
+      "image": "/assets/bases/th19_war_38.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "资源升级",
+      "title": "19 本护资源防三星 (#7)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH__sDKeX-xDKHdK-5qwRns",
+      "src": "https://clashofclans-layouts.com/plans/th_19/farm_7.html",
+      "image": "/assets/bases/th19_farm_7.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "资源升级",
+      "title": "19 本护资源混合阵 (#6)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "混合"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH_KKp0I-NDokaAzciIbOp5",
+      "src": "https://clashofclans-layouts.com/plans/th_19/farm_6.html",
+      "image": "/assets/bases/th19_farm_6.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "排位",
+      "title": "19 本防三星阵 (#18)",
+      "tags": [
+        "排位",
+        "防三星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH_JXgygL6NVSEV9XnXt9uU",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_18.html",
+      "image": "/assets/bases/th19_defence_18.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "排位",
+      "title": "19 本联赛防守阵 (#41)",
+      "tags": [
+        "排位",
+        "联赛",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH__o22gJYaLaC5AI1cg-Kr",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_41.html",
+      "image": "/assets/bases/th19_war_41.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯防二星 (#17)",
+      "tags": [
+        "传奇1",
+        "防二星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH-MNpn8kwitHLEtWvS7CQP",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_17.html",
+      "image": "/assets/bases/th19_defence_17.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯联赛防二星 (#27)",
+      "tags": [
+        "传奇1",
+        "防二星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH-EdBg98bStOSwhi8v1fNm",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_27.html",
+      "image": "/assets/bases/th19_war_27.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯联赛防二星 (#25)",
+      "tags": [
+        "传奇1",
+        "防二星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH-D-m22cJJJP382IszoGzo",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_25.html",
+      "image": "/assets/bases/th19_war_25.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯防二星 (#7)",
+      "tags": [
+        "传奇1",
+        "防二星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH9saG82n3c7zxrlFPLox_q",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_7.html",
+      "image": "/assets/bases/th19_defence_7.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯防二星 (#3)",
+      "tags": [
+        "传奇1",
+        "防二星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH9lZvQ9tD61mA3ScsXMrN8",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_3.html",
+      "image": "/assets/bases/th19_defence_3.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本传奇杯泛用防 (#2)",
+      "tags": [
+        "传奇1",
+        "泛用防",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH9lb_CGE_KByZhomtstssa",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_2.html",
+      "image": "/assets/bases/th19_defence_2.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本联赛防守阵 (#40)",
+      "tags": [
+        "传奇1",
+        "联赛",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH_8FJaRE1xa_FNdNkjDvxc",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_40.html",
+      "image": "/assets/bases/th19_war_40.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本防空防雷龙 (#39)",
+      "tags": [
+        "传奇1",
+        "防空",
+        "防二星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH__h-ZDHckaJHylPIkUymW",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_39.html",
+      "image": "/assets/bases/th19_war_39.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本泛用防三星 (#35)",
+      "tags": [
+        "传奇1",
+        "防三星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AWB%3AAAAAVwAAAAH_JZdINrg6G7qHwlkkBq5A",
+      "src": "https://clashofclans-layouts.com/plans/th_19/war_35.html",
+      "image": "/assets/bases/th19_war_35.webp"
+    },
+    {
+      "lv": 19,
+      "cat": "传奇1",
+      "title": "19 本冲杯防守阵 (#9)",
+      "tags": [
+        "传奇1",
+        "冲杯",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH19%3AHV%3AAAAAVwAAAAH9si1btbvDPYeO3YnxVf-l",
+      "src": "https://clashofclans-layouts.com/plans/th_19/defence_9.html",
+      "image": "/assets/bases/th19_defence_9.webp"
+    },
+    {
+      "lv": 18,
+      "cat": "排位",
+      "title": "18 本冲杯泛用防 (#101)",
+      "tags": [
+        "排位",
+        "泛用防",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAVwAAAAH8QFLtnNGbCtVH9yvtriGj",
+      "src": "https://clashofclans-layouts.com/plans/th_18/defence_101.html",
+      "image": "/assets/bases/th18_defence_101.webp"
+    },
+    {
+      "lv": 18,
+      "cat": "排位",
+      "title": "18 本联赛防三星 (#216)",
+      "tags": [
+        "排位",
+        "防三星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAAMQAAAAKaOVZqVcdl2j32PNriFoGI",
+      "src": "https://clashofclans-layouts.com/plans/th_18/war_216.html",
+      "image": "/assets/bases/th18_war_216.webp"
+    },
+    {
+      "lv": 18,
+      "cat": "资源升级",
+      "title": "18 本护资源混合阵 (#20)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAVwAAAAHnrTmrsuJan9tjf6QYe_Cd",
+      "src": "https://clashofclans-layouts.com/plans/th_18/farm_20.html",
+      "image": "/assets/bases/th18_farm_20.webp"
+    },
+    {
+      "lv": 18,
+      "cat": "资源升级",
+      "title": "18 本护资源混合阵 (#22)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AHV%3AAAAAVwAAAAH6o4n5YZsEJm7bUDtJOMh7",
+      "src": "https://clashofclans-layouts.com/plans/th_18/farm_22.html",
+      "image": "/assets/bases/th18_farm_22.webp"
+    },
+    {
+      "lv": 18,
+      "cat": "排位",
+      "title": "18 本联赛泛用防三星 (#215)",
+      "tags": [
+        "排位",
+        "防三星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAAMQAAAAKaOOnRaUj6hFvc1y8NI0Y5",
+      "src": "https://clashofclans-layouts.com/plans/th_18/war_215.html",
+      "image": "/assets/bases/th18_war_215.webp"
+    },
+    {
+      "lv": 18,
+      "cat": "排位",
+      "title": "18 本防空防雷龙 (#214)",
+      "tags": [
+        "排位",
+        "防空",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH18%3AWB%3AAAAAMQAAAAKaMlJWoPAm11db8wjqkuwb",
+      "src": "https://clashofclans-layouts.com/plans/th_18/war_214.html",
+      "image": "/assets/bases/th18_war_214.webp"
+    },
+    {
+      "lv": 17,
+      "cat": "排位",
+      "title": "17 本冲杯防三星 (#200)",
+      "tags": [
+        "排位",
+        "防三星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAWAAAAAH5bqYq0AB-VmnKo6PCD1cM",
+      "src": "https://clashofclans-layouts.com/plans/th_17/war_200.html",
+      "image": "/assets/bases/th17_war_200.webp"
+    },
+    {
+      "lv": 17,
+      "cat": "排位",
+      "title": "17 本联赛防二星 (#208)",
+      "tags": [
+        "排位",
+        "防二星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAWAAAAAH8hfuJFRUbA2MmAnYC-MGD",
+      "src": "https://clashofclans-layouts.com/plans/th_17/war_208.html",
+      "image": "/assets/bases/th17_war_208.webp"
+    },
+    {
+      "lv": 17,
+      "cat": "资源升级",
+      "title": "17 本护资源泛用防 (#41)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAWAAAAAH8aarESiYGn8Mr-LZFNd4a",
+      "src": "https://clashofclans-layouts.com/plans/th_17/farm_41.html",
+      "image": "/assets/bases/th17_farm_41.webp"
+    },
+    {
+      "lv": 17,
+      "cat": "排位",
+      "title": "17 本联赛防三星 (#207)",
+      "tags": [
+        "排位",
+        "防三星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAWAAAAAH8hS2ZJKDF-Yd9OZhpTDva",
+      "src": "https://clashofclans-layouts.com/plans/th_17/war_207.html",
+      "image": "/assets/bases/th17_war_207.webp"
+    },
+    {
+      "lv": 17,
+      "cat": "排位",
+      "title": "17 本混合防三星 (#89)",
+      "tags": [
+        "排位",
+        "防三星",
+        "混合"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AWB%3AAAAAWAAAAAIAB-LwGIGFLJLnkpuD7nxQ",
+      "src": "https://clashofclans-layouts.com/plans/th_17/defence_89.html",
+      "image": "/assets/bases/th17_defence_89.webp"
+    },
+    {
+      "lv": 17,
+      "cat": "排位",
+      "title": "17 本泛用防守阵 (#90)",
+      "tags": [
+        "排位",
+        "泛用防",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH17%3AHV%3AAAAAWAAAAAIACG0ht1nYIQiB34S0JKWU",
+      "src": "https://clashofclans-layouts.com/plans/th_17/defence_90.html",
+      "image": "/assets/bases/th17_defence_90.webp"
+    },
+    {
+      "lv": 16,
+      "cat": "排位",
+      "title": "16 本冲杯防二星 (#135)",
+      "tags": [
+        "排位",
+        "防二星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAEAAAAALaVr9W60FxjwHX2ZfpE9Uw",
+      "src": "https://clashofclans-layouts.com/plans/th_16/war_135.html",
+      "image": "/assets/bases/th16_war_135.webp"
+    },
+    {
+      "lv": 16,
+      "cat": "排位",
+      "title": "16 本联赛泛用防二星 (#145)",
+      "tags": [
+        "排位",
+        "防二星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAEAAAAALqhRbALFx7-axEZSv-rAaL",
+      "src": "https://clashofclans-layouts.com/plans/th_16/war_145.html",
+      "image": "/assets/bases/th16_war_145.webp"
+    },
+    {
+      "lv": 16,
+      "cat": "资源升级",
+      "title": "16 本护资源防三星 (#34)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AHV%3AAAAAEAAAAALqhDjh_yfKuDRZEtnt5Bui",
+      "src": "https://clashofclans-layouts.com/plans/th_16/farm_34.html",
+      "image": "/assets/bases/th16_farm_34.webp"
+    },
+    {
+      "lv": 16,
+      "cat": "排位",
+      "title": "16 本联赛泛用防三星 (#146)",
+      "tags": [
+        "排位",
+        "防三星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAEAAAAALqhwNRV7AEOZWR8_VJvL8X",
+      "src": "https://clashofclans-layouts.com/plans/th_16/war_146.html",
+      "image": "/assets/bases/th16_war_146.webp"
+    },
+    {
+      "lv": 16,
+      "cat": "排位",
+      "title": "16 本混合防三星 (#87)",
+      "tags": [
+        "排位",
+        "防三星",
+        "混合"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAEAAAAALqhb4HsV0SgBHEvTBB2B7t",
+      "src": "https://clashofclans-layouts.com/plans/th_16/defence_87.html",
+      "image": "/assets/bases/th16_defence_87.webp"
+    },
+    {
+      "lv": 16,
+      "cat": "排位",
+      "title": "16 本联赛防三星 (#144)",
+      "tags": [
+        "排位",
+        "防三星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH16%3AWB%3AAAAAEAAAAALn4ToZHHEa5qwnE3PfCNtW",
+      "src": "https://clashofclans-layouts.com/plans/th_16/war_144.html",
+      "image": "/assets/bases/th16_war_144.webp"
+    },
+    {
+      "lv": 15,
+      "cat": "排位",
+      "title": "15 本冲杯防二星 (#140)",
+      "tags": [
+        "排位",
+        "防二星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAARQAAAAJJWb3cs6A6LHgcjRpszdcQ",
+      "src": "https://clashofclans-layouts.com/plans/th_15/war_140.html",
+      "image": "/assets/bases/th15_war_140.webp"
+    },
+    {
+      "lv": 15,
+      "cat": "排位",
+      "title": "15 本联赛泛用防三星 (#156)",
+      "tags": [
+        "排位",
+        "防三星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAARQAAAAJRWniyMtBXzT4K7SS9yKFI",
+      "src": "https://clashofclans-layouts.com/plans/th_15/war_156.html",
+      "image": "/assets/bases/th15_war_156.webp"
+    },
+    {
+      "lv": 15,
+      "cat": "资源升级",
+      "title": "15 本护资源防三星 (#42)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AHV%3AAAAARQAAAAJQ8YI0WfHsCSJSI6q8rXJ6",
+      "src": "https://clashofclans-layouts.com/plans/th_15/farm_42.html",
+      "image": "/assets/bases/th15_farm_42.webp"
+    },
+    {
+      "lv": 15,
+      "cat": "资源升级",
+      "title": "15 本护资源阵 (#41)",
+      "tags": [
+        "资源升级",
+        "护资源"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AHV%3AAAAARQAAAAJQ73SsP05OLrU3MGBviIAA",
+      "src": "https://clashofclans-layouts.com/plans/th_15/farm_41.html",
+      "image": "/assets/bases/th15_farm_41.webp"
+    },
+    {
+      "lv": 15,
+      "cat": "排位",
+      "title": "15 本防三星阵 (#101)",
+      "tags": [
+        "排位",
+        "防三星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AHV%3AAAAARQAAAAJTYAUiUXpvh2F_00kaDFFr",
+      "src": "https://clashofclans-layouts.com/plans/th_15/defence_101.html",
+      "image": "/assets/bases/th15_defence_101.webp"
+    },
+    {
+      "lv": 15,
+      "cat": "排位",
+      "title": "15 本联赛防二星 (#158)",
+      "tags": [
+        "排位",
+        "防二星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH15%3AWB%3AAAAARQAAAAJR6tiE0c1M0BU9WM7nnbGP",
+      "src": "https://clashofclans-layouts.com/plans/th_15/war_158.html",
+      "image": "/assets/bases/th15_war_158.webp"
+    },
+    {
+      "lv": 14,
+      "cat": "排位",
+      "title": "14 本冲杯防三星 (#96)",
+      "tags": [
+        "排位",
+        "防三星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AHV%3AAAAAQAAAAAJax6g6DbR-bIWbO01VCbEL",
+      "src": "https://clashofclans-layouts.com/plans/th_14/defence_96.html",
+      "image": "/assets/bases/th14_defence_96.webp"
+    },
+    {
+      "lv": 14,
+      "cat": "排位",
+      "title": "14 本联赛泛用防三星 (#250)",
+      "tags": [
+        "排位",
+        "防三星",
+        "泛用防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAQAAAAAJmMRZC9RbH7YmkIy1xbw8G",
+      "src": "https://clashofclans-layouts.com/plans/th_14/war_250.html",
+      "image": "/assets/bases/th14_war_250.webp"
+    },
+    {
+      "lv": 14,
+      "cat": "资源升级",
+      "title": "14 本满防护资源 (#55)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AHV%3AAAAAQAAAAAJikey45FMeVb2567hRlciR",
+      "src": "https://clashofclans-layouts.com/plans/th_14/farm_55.html",
+      "image": "/assets/bases/th14_farm_55.webp"
+    },
+    {
+      "lv": 14,
+      "cat": "排位",
+      "title": "14 本联赛防二星 (#249)",
+      "tags": [
+        "排位",
+        "防二星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AWB%3AAAAAQAAAAAJika8fqhOwHulI6j7LDVWx",
+      "src": "https://clashofclans-layouts.com/plans/th_14/war_249.html",
+      "image": "/assets/bases/th14_war_249.webp"
+    },
+    {
+      "lv": 14,
+      "cat": "排位",
+      "title": "14 本防三星阵 (#104)",
+      "tags": [
+        "排位",
+        "防三星",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AHV%3AAAAAQAAAAAJikc4aSiVarGefO-no0Mwn",
+      "src": "https://clashofclans-layouts.com/plans/th_14/defence_104.html",
+      "image": "/assets/bases/th14_defence_104.webp"
+    },
+    {
+      "lv": 14,
+      "cat": "排位",
+      "title": "14 本冲杯防守阵 (#103)",
+      "tags": [
+        "排位",
+        "冲杯",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH14%3AHV%3AAAAAQAAAAAJilkgK7_0WRUju9hhOV1Br",
+      "src": "https://clashofclans-layouts.com/plans/th_14/defence_103.html",
+      "image": "/assets/bases/th14_defence_103.webp"
+    },
+    {
+      "lv": 13,
+      "cat": "排位",
+      "title": "13 本冲杯防三星 (#301)",
+      "tags": [
+        "排位",
+        "联赛",
+        "防守"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAADgAAAALU1SzqnYuPn7xSY1LkgMon",
+      "src": "https://clashofclans-layouts.com/plans/th_13/war_301.html",
+      "image": "/assets/bases/th13_war_301.webp"
+    },
+    {
+      "lv": 13,
+      "cat": "资源升级",
+      "title": "13 本护资源防三星 (#84)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "防三星"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAADgAAAALwGRmxYTw-Mgs4BjWeDDY7",
+      "src": "https://clashofclans-layouts.com/plans/th_13/farm_84.html",
+      "image": "/assets/bases/th13_farm_84.webp"
+    },
+    {
+      "lv": 13,
+      "cat": "资源升级",
+      "title": "13 本满防护资源 (#83)",
+      "tags": [
+        "资源升级",
+        "护资源",
+        "满防"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAADgAAAALv-iJKuzVCI1GmKiqth2wP",
+      "src": "https://clashofclans-layouts.com/plans/th_13/farm_83.html",
+      "image": "/assets/bases/th13_farm_83.webp"
+    },
+    {
+      "lv": 13,
+      "cat": "排位",
+      "title": "13 本混合冲杯阵 (#153)",
+      "tags": [
+        "排位",
+        "冲杯",
+        "混合"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAADgAAAALrizGET2NXCrB3C__qCIuV",
+      "src": "https://clashofclans-layouts.com/plans/th_13/defence_153.html",
+      "image": "/assets/bases/th13_defence_153.webp"
+    },
+    {
+      "lv": 13,
+      "cat": "排位",
+      "title": "13 本联赛防三星 (#323)",
+      "tags": [
+        "排位",
+        "防三星",
+        "联赛"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AWB%3AAAAADgAAAALv-8rT7tN1_4OQP3dhuD3I",
+      "src": "https://clashofclans-layouts.com/plans/th_13/war_323.html",
+      "image": "/assets/bases/th13_war_323.webp"
+    },
+    {
+      "lv": 13,
+      "cat": "排位",
+      "title": "13 本混合防三星 (#152)",
+      "tags": [
+        "排位",
+        "防三星",
+        "混合"
+      ],
+      "link": "https://link.clashofclans.com/en?action=OpenLayout&id=TH13%3AHV%3AAAAADgAAAALrEaUl25FDe2_-P2EkzY2r",
+      "src": "https://clashofclans-layouts.com/plans/th_13/defence_152.html",
+      "image": "/assets/bases/th13_defence_152.webp"
+    }
+  ]
+}

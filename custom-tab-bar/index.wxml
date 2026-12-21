@@ -1,0 +1,1 @@
+<view class="dock flex"><view wx:for="{{items}}" wx:key="*this" data-i="{{index}}" bindtap="switchPage" role="button" aria-label="{{item}}" class="navitem col {{selected===index?'gold':'muted'}}"><view class="center tabic {{selected===index?'sel':''}}"><image class="navimg" src="/assets/{{icons[index]}}{{selected===index?'-a':''}}.png"/></view>{{item}}</view></view>

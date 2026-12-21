@@ -1,0 +1,30 @@
+<view class="screen">
+<view class="panel me-hero">
+<image class="warden-bg" src="/assets/me-valkyrie.webp" mode="aspectFill"/>
+<view class="me-shade"></view>
+<view class="me-inner col">
+<view class="me-top">
+<view class="flex spaced me-head">
+<view class="grow"><view class="me-eyebrow">COC · 阵型小站</view><view class="h1 me-name">本机访客</view><view class="note me-sub">登录功能暂未开放</view></view>
+<button aria-label="使用说明" class="hit me-info" bindtap="help"><image class="ic" src="/assets/info.png"/></button>
+</view>
+<view class="line me-line"></view>
+<button class="menu between me-row" bindtap="openBind"><view class="flex gap"><image class="ic" src="/assets/shield-a.png"/>创作者绑定</view><view class="flex gap {{bind.urgent?'gold':'teal'}}">{{bind.text}}<image class="sm" src="/assets/right.png"/></view></button>
+<button class="menu between me-row" bindtap="post"><view class="flex gap"><image class="ic" src="/assets/upload-a.png"/>玩家投稿与反馈</view><image class="sm" src="/assets/right.png"/></button>
+</view>
+<view wx:if="{{likes.length||posts.length}}" class="me-stats flex">
+<view class="me-stat col"><text class="me-snum gold">{{likes.length}}</text><text class="me-slbl">我的收藏</text></view>
+<view class="me-sdiv"></view>
+<view class="me-stat col"><text class="me-snum teal">{{posts.length}}</text><text class="me-slbl">我的投稿</text></view>
+</view>
+</view>
+</view>
+<view class="togs block-title me-togs"><button class="tog {{mode===0?'sel':''}}" data-i="{{0}}" bindtap="switchMode">我的喜欢 · {{likes.length}}</button><button class="tog {{mode===1?'sel':''}}" data-i="{{1}}" bindtap="switchMode">投稿记录 · {{posts.length}}</button></view>
+<block wx:if="{{!mode}}"><view class="rows"><zx-card wx:for="{{likes}}" wx:key="id" item="{{item}}" bind:open="detail"/></view>
+<view wx:if="{{!likes.length}}" class="me-empty"><view class="me-empty-frame"><image class="me-empty-pic" src="/assets/me-rootrider.webp" mode="aspectFit"/><view class="me-empty-fade"></view></view><view class="me-empty-body col"><text class="me-empty-txt">喜欢的阵型和配兵会保存在这里</text><text class="me-empty-sub">点击收藏即可随时回看与复制</text><button class="primary compact me-empty-btn" bindtap="library">去阵容看看</button></view></view></block>
+<block wx:else><view class="panel section me-post" wx:for="{{posts}}" wx:key="id" wx:for-index="postIndex">
+<view class="between gap"><text class="h3 grow">{{item.feedback?item.kind:item.title}}</text><text class="label {{item.state==='待审核'?'hot':'green'}}">{{item.state}}</text></view>
+<view class="note section">{{item.date}} · 仅本机记录</view><view class="section">{{item.text}}</view>
+<view class="flex gap section"><image class="uploaded" mode="aspectFill" wx:for="{{item.images}}" wx:for-item="pic" wx:key="*this" src="{{pic}}" data-src="{{pic}}" data-i="{{postIndex}}" bindtap="pic"/></view>
+</view><view wx:if="{{!posts.length}}" class="me-empty"><view class="me-empty-frame"><image class="me-empty-pic" src="/assets/me-rootrider.webp" mode="aspectFit"/><view class="me-empty-fade"></view></view><view class="me-empty-body col"><text class="me-empty-txt">还没有投稿记录</text><text class="me-empty-sub">分享你的实用阵型或配兵建议</text><button class="primary compact me-empty-btn" bindtap="post">提交第一条</button></view></view></block>
+<zx-binder id="binder" bind:updated="refresh"/></view>

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "配兵",
+  "usingComponents": {
+    "zx-card": "/components/card/index",
+    "zx-filters": "/components/filters/index",
+    "zx-squad": "/components/squad/index"
+  }
+}
