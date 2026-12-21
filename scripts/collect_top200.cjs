@@ -3,7 +3,7 @@ const path = require('node:path')
 const levels = require('../config/levels.js')
 
 const TOP_BASE = 200
-const GLOBAL_LOCATION_ID = 32000006
+const GLOBAL_LOCATION_ID = 'global'
 const BASE = process.env.COC_API_BASE || 'https://cocproxy.royaleapi.dev/v1'
 const RAW_FILE = path.resolve(__dirname, '../data/raw-week.json')
 
