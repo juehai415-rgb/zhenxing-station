@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "topBase": 200,
+  "source": "Clash of Clans Official API (via RoyaleAPI proxy)",
+  "updatedAt": "2026-12-28T07:42:36.598Z",
+  "window": {
+    "start": "2026-12-21T05:00:00.000Z",
+    "end": "2026-12-28T05:00:00.000Z",
+    "label": "2026-12-21 至 2026-12-28"
+  },
+  "sampleCount": 36055,
+  "uniqueAttackers": 935,
+  "uniqueDefenders": 3320,
+  "hasArmyDetails": true,
+  "armySampleCount": 36047,
+  "overallThreeStarRate": 63.6,
+  "summary": {
+    "listedPct": 73.7,
+    "groundPct": 38.7,
+    "airPct": 34.9,
+    "otherPct": 26.3,
+    "groundEstPlayers": 77,
+    "airEstPlayers": 70,
+    "otherEstPlayers": 53
+  },
+  "items": [
+    {
+      "rank": 1,
+      "key": "%E5%BC%93%E7%AE%AD%E6%89%8B+balloon%20squad+inferno%20dragon",
+      "name": "Balloon Squad + 弓箭手 + Inferno Dragon",
+      "category": "空军",
+      "units": [
+        {
+          "name": "Balloon Squad",
+          "qty": 16
+        },
+        {
+          "name": "弓箭手",
+          "qty": 4
+        },
+        {
+          "name": "Inferno Dragon",
+          "qty": 3
+        }
+      ],
+      "samples": 8248,
+      "usage": 22.9,
+      "stars": 70,
+      "avgDestruction": 96.9,
+      "estPlayers": 46
+    },
+    {
+      "rank": 2,
+      "key": "%E5%BC%93%E7%AE%AD%E6%89%8B+barch%20squad+p.e.k.k.a%20titan%20squad",
+      "name": "Barch Squad + P.E.K.K.A Titan Squad + 弓箭手",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "Barch Squad",
+          "qty": 4
+        },
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "弓箭手",
+          "qty": 3
+        }
+      ],
+      "samples": 4216,
+      "usage": 11.7,
+      "stars": 62.5,
+      "avgDestruction": 96.1,
+      "estPlayers": 23
+    },
+    {
+      "rank": 3,
+      "key": "golem%20witch%20squad+healer%20squad+p.e.k.k.a%20titan%20squad",
+      "name": "P.E.K.K.A Titan Squad + Golem Witch Squad + Healer Squad",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "Golem Witch Squad",
+          "qty": 1
+        },
+        {
+          "name": "Healer Squad",
+          "qty": 1
+        }
+      ],
+      "samples": 3717,
+      "usage": 10.3,
+      "stars": 57.7,
+      "avgDestruction": 94.7,
+      "estPlayers": 21
+    },
+    {
+      "rank": 4,
+      "key": "%E4%BA%A1%E7%81%B5+balloon%20squad+inferno%20dragon",
+      "name": "Balloon Squad + Inferno Dragon + 亡灵",
+      "category": "空军",
+      "units": [
+        {
+          "name": "Balloon Squad",
+          "qty": 15
+        },
+        {
+          "name": "Inferno Dragon",
+          "qty": 3
+        },
+        {
+          "name": "亡灵",
+          "qty": 3
+        }
+      ],
+      "samples": 2504,
+      "usage": 6.9,
+      "stars": 69.2,
+      "avgDestruction": 96.6,
+      "estPlayers": 14
+    },
+    {
+      "rank": 5,
+      "key": "%E5%A4%A9%E4%BD%BF+%E5%BC%93%E7%AE%AD%E6%89%8B+rocket%20balloon",
+      "name": "Rocket Balloon + 天使 + 弓箭手",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "Rocket Balloon",
+          "qty": 9
+        },
+        {
+          "name": "天使",
+          "qty": 5
+        },
+        {
+          "name": "弓箭手",
+          "qty": 5
+        }
+      ],
+      "samples": 1247,
+      "usage": 3.5,
+      "stars": 59.4,
+      "avgDestruction": 97.4,
+      "estPlayers": 7
+    },
+    {
+      "rank": 6,
+      "key": "balloon%20squad+ice%20hound+inferno%20dragon",
+      "name": "Balloon Squad + Inferno Dragon + Ice Hound",
+      "category": "空军",
+      "units": [
+        {
+          "name": "Balloon Squad",
+          "qty": 15
+        },
+        {
+          "name": "Inferno Dragon",
+          "qty": 3
+        },
+        {
+          "name": "Ice Hound",
+          "qty": 1
+        }
+      ],
+      "samples": 953,
+      "usage": 2.6,
+      "stars": 76.6,
+      "avgDestruction": 97.4,
+      "estPlayers": 5
+    },
+    {
+      "rank": 7,
+      "key": "%E5%BC%93%E7%AE%AD%E6%89%8B+golem%20witch%20squad+p.e.k.k.a%20titan%20squad",
+      "name": "P.E.K.K.A Titan Squad + 弓箭手 + Golem Witch Squad",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "弓箭手",
+          "qty": 3
+        },
+        {
+          "name": "Golem Witch Squad",
+          "qty": 1
+        }
+      ],
+      "samples": 879,
+      "usage": 2.4,
+      "stars": 62.1,
+      "avgDestruction": 94.9,
+      "estPlayers": 5
+    },
+    {
+      "rank": 8,
+      "key": "barch%20squad+p.e.k.k.a%20titan%20squad+super%20wall%20breaker",
+      "name": "P.E.K.K.A Titan Squad + Barch Squad + Super Wall Breaker",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "Barch Squad",
+          "qty": 2
+        },
+        {
+          "name": "Super Wall Breaker",
+          "qty": 2
+        }
+      ],
+      "samples": 858,
+      "usage": 2.4,
+      "stars": 60.4,
+      "avgDestruction": 95.9,
+      "estPlayers": 5
+    },
+    {
+      "rank": 9,
+      "key": "barch%20squad+p.e.k.k.a%20titan%20squad+wall%20breaker%20squad",
+      "name": "P.E.K.K.A Titan Squad + Wall Breaker Squad + Barch Squad",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "Wall Breaker Squad",
+          "qty": 2
+        },
+        {
+          "name": "Barch Squad",
+          "qty": 1
+        }
+      ],
+      "samples": 689,
+      "usage": 1.9,
+      "stars": 54,
+      "avgDestruction": 94.9,
+      "estPlayers": 4
+    },
+    {
+      "rank": 10,
+      "key": "%E6%A0%B9%E8%94%93%E5%A5%B3%E5%B7%AB+barch%20squad+p.e.k.k.a%20titan%20squad",
+      "name": "P.E.K.K.A Titan Squad + Barch Squad + 根蔓女巫",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "Barch Squad",
+          "qty": 2
+        },
+        {
+          "name": "根蔓女巫",
+          "qty": 2
+        }
+      ],
+      "samples": 629,
+      "usage": 1.7,
+      "stars": 58.3,
+      "avgDestruction": 95,
+      "estPlayers": 3
+    },
+    {
+      "rank": 11,
+      "key": "golem%20witch%20squad+p.e.k.k.a%20titan%20squad+super%20wall%20breaker",
+      "name": "P.E.K.K.A Titan Squad + Super Wall Breaker + Golem Witch Squad",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "Super Wall Breaker",
+          "qty": 2
+        },
+        {
+          "name": "Golem Witch Squad",
+          "qty": 1
+        }
+      ],
+      "samples": 625,
+      "usage": 1.7,
+      "stars": 51.5,
+      "avgDestruction": 93.8,
+      "estPlayers": 3
+    },
+    {
+      "rank": 12,
+      "key": "%E5%A4%A9%E4%BD%BF+%E6%8A%95%E7%9F%9B%E6%89%8B+%E6%A0%B9%E8%94%93%E5%A5%B3%E5%B7%AB",
+      "name": "投矛手 + 天使 + 根蔓女巫",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "投矛手",
+          "qty": 8
+        },
+        {
+          "name": "天使",
+          "qty": 5
+        },
+        {
+          "name": "根蔓女巫",
+          "qty": 4
+        }
+      ],
+      "samples": 588,
+      "usage": 1.6,
+      "stars": 67,
+      "avgDestruction": 95.8,
+      "estPlayers": 3
+    },
+    {
+      "rank": 13,
+      "key": "golem%20witch%20squad+p.e.k.k.a%20titan%20squad+wall%20breaker%20squad",
+      "name": "P.E.K.K.A Titan Squad + Wall Breaker Squad + Golem Witch Squad",
+      "category": "陆军",
+      "units": [
+        {
+          "name": "P.E.K.K.A Titan Squad",
+          "qty": 4
+        },
+        {
+          "name": "Wall Breaker Squad",
+          "qty": 2
+        },
+        {
+          "name": "Golem Witch Squad",
+          "qty": 1
+        }
+      ],
+      "samples": 520,
+      "usage": 1.4,
+      "stars": 51,
+      "avgDestruction": 93.9,
+      "estPlayers": 3
+    },
+    {
+      "rank": 14,
+      "key": "%E5%A4%A9%E4%BD%BF+rocket%20balloon+super%20minion",
+      "name": "Rocket Balloon + 天使 + Super Minion",
+      "category": "空军",
+      "units": [
+        {
+          "name": "Rocket Balloon",
+          "qty": 9
+        },
+        {
+          "name": "天使",
+          "qty": 5
+        },
+        {
+          "name": "Super Minion",
+          "qty": 3
+        }
+      ],
+      "samples": 457,
+      "usage": 1.3,
+      "stars": 67,
+      "avgDestruction": 97.6,
+      "estPlayers": 3
+    },
+    {
+      "rank": 15,
+      "key": "%E5%A4%A9%E4%BD%BF+%E7%82%B8%E5%BC%B9%E4%BA%BA+rocket%20balloon",
+      "name": "Rocket Balloon + 天使 + 炸弹人",
+      "category": "空军",
+      "units": [
+        {
+          "name": "Rocket Balloon",
+          "qty": 10
+        },
+        {
+          "name": "天使",
+          "qty": 5
+        },
+        {
+          "name": "炸弹人",
+          "qty": 5
+        }
+      ],
+      "samples": 428,
+      "usage": 1.2,
+      "stars": 54,
+      "avgDestruction": 96.7,
+      "estPlayers": 2
+    }
+  ]
+}
